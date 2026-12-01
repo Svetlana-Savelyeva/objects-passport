@@ -8718,7 +8718,13 @@
    "cmvlirc9b": true,
    "cmvlirs5z": true
   },
-  "photos": [],
+  "photos": [
+   {
+    "path": "files/o-90/1796149345638-dsc01046-hdr.jpg",
+    "caption": "DSC01046-HDR",
+    "type": "image/jpeg"
+   }
+  ],
   "custom": [
    {
     "label": "Инструкция по заезду",
