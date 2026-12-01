@@ -8695,6 +8695,119 @@
   "enc": "cVysTUEP6eI42yvNiFbkeLOSk3T9tK+smKYWtCll0mob1CluFC7BBWmxwyKqKybZLOBr+Im3JAebMX3cUXrrMR0XwBlZ5S8iSAft4bAij4cSkDkvlHMXJW1aepir/fg//XuB5nCjH2GNJij9V2J/38DZ0cULFWprm772sy93aQ0rctQt2udVG1o0U+5AHIypmCOcax7LudaNdILQXloaImatho35Sb5fdvpJlguB1JSUFBN8zEyJp/It7TRSmWvscsYV4Q9l/ChislvUBJClZcq9Rl5rdM1Htxgqup5GTi1KJeLq4o7GJ+pcDUz0HQHMcFbWtdgbGIwiNZmDjXP/i9nQ3fz79XyNi0hy"
  },
  {
+  "id": "o-90",
+  "num": "90",
+  "name": "Элли",
+  "city": "Санкт-Петербург",
+  "order": 90,
+  "amenities": {
+   "loggia": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "shower": true,
+   "coffee": true,
+   "kettle": true,
+   "heatedfloor": true,
+   "vacuum": true,
+   "alice": true,
+   "cmvlirc9b": true,
+   "cmvlirs5z": true
+  },
+  "photos": [],
+  "custom": [
+   {
+    "label": "Инструкция по заезду",
+    "value": "https://merinohome.ru/i90"
+   },
+   {
+    "label": "Страница на сайте",
+    "value": "https://merinohome.ru/Ellie"
+   },
+   {
+    "label": "Счетчики",
+    "value": ""
+   },
+   {
+    "label": "Среднесрок (да/нет)",
+    "value": ""
+   },
+   {
+    "label": "Дополнительное белье",
+    "value": "Его пока нет, но позже возможно появится раскладное кресло"
+   },
+   {
+    "label": "Собственник",
+    "value": ""
+   },
+   {
+    "label": "Видео",
+    "value": ""
+   }
+  ],
+  "address": "Дальневосточный пр. 19/1",
+  "apt": "727",
+  "district": "Невский • Правый берег",
+  "districtColor": "#ff8f59",
+  "entrance": "5",
+  "floor": "12",
+  "coords": "59.907234, 30.446501",
+  "metroLine": "Оранжевый",
+  "metro": "Большевиков",
+  "metroWalk": "20",
+  "nav": "https://yandex.ru/maps/-/CXsWrNPm",
+  "parking": "🚗 Парковка: Бесплатная, нужно поискать место поблизости.",
+  "extraLink": "",
+  "launch": "2026-12",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "2",
+  "guests": "2",
+  "ceiling": "2,7",
+  "floorsTotal": "15",
+  "view": "Во двор. Двор закрыт от посторонних",
+  "provider": "Нева-Линк",
+  "contract": "",
+  "payer": "Собственник",
+  "providerPhone": "",
+  "wifiName": "Nevalink_727",
+  "netNotes": "",
+  "ukName": "ЖК Пульс Премьер",
+  "ukPhone": "+7 812 240-28-28",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "nearby": "",
+  "notes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/Ellie"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_28_m_1_krovat_8505875946"
+   }
+  },
+  "tasks": [],
+  "sleep": {
+   "bed160": 1
+  },
+  "secretFilled": [
+   "access",
+   "wifiPass"
+  ],
+  "enc": "gs7adFUrCiOmjvkB99mdkFXZlJonbYKPO6qDS9F4YfxLNM0boII2NIHKh6GHELpXSGngyybElRsbQ3/icFmOrF3OETXxNTxl0TBfIrWhFMHaI3Cl7IgmU1pnU9SzXEit56pdWKKPvl9j+wRwPqYXG898nvRrKuldcs7aFPsNCnDoMIMkAOMzZd8e8jPMvRZNTgs="
+ },
+ {
   "id": "msk-01",
   "num": "М/01",
   "name": "Небо",
