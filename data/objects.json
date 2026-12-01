@@ -8834,6 +8834,122 @@
   "enc": "gs7adFUrCiOmjvkB99mdkFXZlJonbYKPO6qDS9F4YfxLNM0boII2NIHKh6GHELpXSGngyybElRsbQ3/icFmOrF3OETXxNTxl0TBfIrWhFMHaI3Cl7IgmU1pnU9SzXEit56pdWKKPvl9j+wRwPqYXG898nvRrKuldcs7aFPsNCnDoMIMkAOMzZd8e8jPMvRZNTgs="
  },
  {
+  "id": "o-91",
+  "num": "50",
+  "name": "Лея",
+  "city": "Санкт-Петербург",
+  "order": 91,
+  "amenities": {
+   "loggia": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "shower": true,
+   "steamer": true,
+   "kettle": true,
+   "blackout": true,
+   "vacuum": true,
+   "cmvliqqrp": true,
+   "cmvlirs5z": true
+  },
+  "photos": [],
+  "custom": [
+   {
+    "label": "Инструкция по заезду",
+    "value": "https://merinohome.ru/i50"
+   },
+   {
+    "label": "Страница на сайте",
+    "value": "https://merinohome.ru/Leia"
+   },
+   {
+    "label": "Счетчики",
+    "value": ""
+   },
+   {
+    "label": "Среднесрок (да/нет)",
+    "value": ""
+   },
+   {
+    "label": "Дополнительное белье",
+    "value": "В шкафу в серых скубах"
+   },
+   {
+    "label": "Собственник",
+    "value": "Жикина Ирина"
+   },
+   {
+    "label": "Видео",
+    "value": ""
+   }
+  ],
+  "address": "Арцеуловская ал, д 9 стр 1",
+  "apt": "1420",
+  "district": "Коменда",
+  "districtColor": "#001886",
+  "entrance": "11",
+  "floor": "1",
+  "coords": "60.035940, 30.195691",
+  "metroLine": "Фиолетовый",
+  "metro": "Комендантский пр.",
+  "metroWalk": "60",
+  "nav": "https://yandex.ru/maps/-/CXs0QULX",
+  "parking": "🚗 Парковка: Бесплатная, нужно поискать место поблизости за пределами двора",
+  "extraLink": "",
+  "launch": "2026-12",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
+  "ceiling": "2,7",
+  "floorsTotal": "13",
+  "view": "Во двор. Двор закрыт от посторонних",
+  "provider": "",
+  "contract": "",
+  "payer": "Собственник",
+  "providerPhone": "",
+  "wifiName": "Et_kv1420",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "nearby": "",
+  "notes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/Leia"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25_m_2_krovati_8411017449"
+   }
+  },
+  "tasks": [],
+  "sleep": {
+   "bed160": 1,
+   "chair": 1
+  },
+  "secretFilled": [
+   "access",
+   "wifiPass"
+  ],
+  "enc": "HcFPD2Ko1Yry4tNbrNR/VMb/TK+0puM2LxM1nj+Mz4BOqzd/60NnZeUM9JzgnLT00Qr9v5uZ6m515cP2T8Dn+s8lA+kf4Y2X5jZ4GkcoCMqkaEpB5vnFHjK9CEjAyrDZnJNIj2a+kT7J2BplZrNlkQGzqF6G0+lHzyqz+cTlHrEqo0bYqUqE59kUxPdmVGHsIUnDIwO089kexgRt++mANAgbWex/l72PCeV3KajQTyU6wnrYEXCuJEQvRqbQXSkvq0NKPfxpiA/E2QYUq++sRpLMG4CYL9cAK+uEcKg4tlhBlZnUub4U/zfZvGYrHc7r8YhAgLU1B7k7kyM0Bd/BzKidDZVFP/xXUQkkLMLoqLHWNhcQ5TxuwloiLGhZ+V01Kb9z+K1q+H20FSkRtiEkFVDkOUJpBmLhpiJsg0OlwxfOPERo176ABVlZ4I5rU0Zi1pBdTqs="
+ },
+ {
   "id": "msk-01",
   "num": "М/01",
   "name": "Небо",
