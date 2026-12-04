@@ -73,7 +73,7 @@
    },
    {
     "label": "Собственник",
-    "value": ""
+    "value": "Мокрова Светлана Николаевна\n+79111667867"
    },
    {
     "label": "Видео",
@@ -122,20 +122,20 @@
   "ukNotes": "ЖК Триумф Парк",
   "checkIn": "15:00",
   "checkOut": "12:00",
-  "secretFilled": [
-   "access",
-   "wifiPass"
-  ],
-  "enc": "jofNnaKV5m3uruMAC+ru6P1c7uhzXmPjDfZ7iBFhbaQjyC9tq4Grgo62NKF/nqqOM7b3onvOX5H9wDsy2itZweniIAIwC+rSehDQXFGkSN4cDAgn6jbn41ZQMz3JNlCQOeq31ifO97htjqA9bmlVroDqGDxhmTn+kfbXWnoOfemNhDF/MvsQnThoXSECoeN5bSCahWV/zgw=",
   "listings": {
    "site": {
     "on": true,
     "url": "https://merinohome.ru/zeus"
-   },
-   "avito": {
-    "on": false
    }
-  }
+  },
+  "launch": "",
+  "netNotes": "",
+  "tasks": [],
+  "secretFilled": [
+   "access",
+   "wifiPass"
+  ],
+  "enc": "jofNnaKV5m3uruMAC+ru6P1c7uhzXmPjDfZ7iBFhbaQjyC9tq4Grgo62NKF/nqqOM7b3onvOX5H9wDsy2itZweniIAIwC+rSehDQXFGkSN4cDAgn6jbn41ZQMz3JNlCQOeq31ifO97htjqA9bmlVroDqGDxhmTn+kfbXWnoOfemNhDF/MvsQnThoXSECoeN5bSCahWV/zgw="
  },
  {
   "id": "o-02",
