@@ -183,7 +183,7 @@
   "contract": "1031872",
   "providerPhone": "",
   "wifiName": "TP-Link_DFDB",
-  "nearby": "",
+  "nearby": "- Парк Сосновка\n\n- Орловский карьер и Казачий хутор Приморский\n\n- ФГБУ “НМИЦ им. В.А. Алмазова\n\n- Санкт-Петербургская клиническая больница Российской Академии Наук\n\n- Физкультурно-оздоровительный комплекс Газпром",
   "notes": "",
   "custom": [
    {
@@ -204,7 +204,7 @@
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Где взять дополнительный комплект белья ?\nДополнительные комплекты постельного белья и полотенец для третьего гостя лежат в шкафу в прихожей в белом в скубе. (Одеяло, подушка, простынь, полотенца (все белье чистое, после прачечной))"
    },
    {
     "label": "Собственник",
@@ -248,17 +248,29 @@
   "checkOut": "12:00",
   "payer": "",
   "netNotes": "Код пароль: 5937\nОформлен на телефон: 89508096209",
-  "ukName": "",
+  "ukName": "УК «Зелёный проспект»",
   "ukPhone": "+7 812 677-50-26",
   "ukDispatch": "+7 812 679-19-98",
   "ukEmail": "info@uk-zelpro.ru",
   "ukApp": "",
   "ukOffice": "",
-  "ukNotes": "",
+  "ukNotes": "ЖК Панорама парк Сосновка\nДиспетчерская (круглосуточно): +7 (812) 679-19-98",
   "sleep": {
    "bed180": 1,
    "sofa": 1
   },
+  "launch": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/vangog"
+   },
+   "avito": {
+    "on": true,
+    "url": "avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_41_m_2_krovati_7908872228?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJuN3gxTjE0b1BXd3MzbGxoIjt9ahDQuD8AAAA"
+   }
+  },
+  "tasks": [],
   "secretFilled": [
    "access",
    "wifiPass"
