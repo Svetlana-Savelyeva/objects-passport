@@ -705,32 +705,47 @@
   "nav": "https://yandex.ru/maps/-/CPtNb442",
   "metroLine": "Фиолетовый",
   "metro": "Обводный канал",
-  "metroWalk": "",
+  "metroWalk": "20",
   "parking": "Бесплатная, нужно поискать место поблизости",
   "photoLink": "https://drive.google.com/file/d/1UkqWfFPa01YEv6tov8dOxPglAteQjv8Y/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
-  "ceiling": "",
-  "floorsTotal": "",
-  "view": "",
-  "amenities": {},
+  "area": "24",
+  "rooms": "1",
+  "beds": "3",
+  "guests": "3",
+  "ceiling": "2,7",
+  "floorsTotal": "8",
+  "view": "Во двор. Двор закрыт от посторонних",
+  "amenities": {
+   "ac": true,
+   "washer": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "shower": true,
+   "kettle": true,
+   "blackout": true,
+   "vacuum": true,
+   "alice": true,
+   "cmvliqqrp": true,
+   "cmvlirs5z": true,
+   "cmxzwb70o": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
-  "wifiName": "",
-  "nearby": "",
+  "wifiName": "MerinoHome",
+  "nearby": "Рядом ТЦ Галерея, Невский Атриум, Владимирский Пассаж. Рядом Театр им. Ленсовета, Музей Арктики и Антарктики, До Невского пр. - 10 минут на машине",
   "notes": "",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i06"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/mild"
    },
    {
     "label": "Счетчики",
@@ -742,7 +757,7 @@
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Дополнительные комплекты постельного белья и полотенец для третьего гостя лежат в шкафу в прихожей в белом в скубе. (Одеяло, подушка, простынь, полотенца (все белье чистое, после прачечной))"
    },
    {
     "label": "Собственник",
@@ -781,6 +796,34 @@
    }
   ],
   "order": 6,
+  "apt": "39",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "ООО «ПИК-КОМФОРТ ПРОФИ",
+  "ukPhone": "8 495 505-89-89",
+  "ukDispatch": "8 495 505-89-89",
+  "ukEmail": "hotline@pik-comfort.ru",
+  "ukApp": "https://alkor-uk.ru/page72865759.html",
+  "ukOffice": "ул. Тосина, 1, к. 1, стр. 1",
+  "ukNotes": "ЖК «Аэронавт» \nТелефоны диспетчерской / горячей линии: +7 (495) 505-89-89, +7 (343) 227-22-97.",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/mild"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_24_m_2_krovati_7876278707?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJvZ0RxZ0NSb084V0c2ZU92Ijt9P2ks_z8AAAA&guestsDetailed=%7B%22version%22%3A1%2C%22totalCount%22%3A2%2C%22adultsCount%22%3A2%2C%22children%22%3A%5B%5D%7D&checkIn=2027-02-01&checkOut=2027-02-28"
+   }
+  },
+  "tasks": [],
+  "sleep": {
+   "bed160": 1,
+   "chair": 1
+  },
   "secretFilled": [
    "access"
   ],
