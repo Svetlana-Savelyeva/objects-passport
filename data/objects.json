@@ -1133,32 +1133,55 @@
   "nav": "https://yandex.ru/maps/-/CPtNfO3q",
   "metroLine": "Синий",
   "metro": "Электросила",
-  "metroWalk": "",
+  "metroWalk": "30",
   "parking": "Бесплатная, нужно поискать место поблизости",
   "photoLink": "https://drive.google.com/file/d/16gyq-vUKM3XTE3Py-py_9X1-emOUpvT8/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "116",
+  "rooms": "3",
+  "beds": "5",
+  "guests": "5",
   "ceiling": "",
-  "floorsTotal": "",
-  "view": "",
-  "amenities": {},
+  "floorsTotal": "9",
+  "view": "На тихую улицу",
+  "amenities": {
+   "loggia": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "workspace": true,
+   "bath": true,
+   "shower": true,
+   "flowheater": true,
+   "steamer": true,
+   "coffee": true,
+   "kettle": true,
+   "blackout": true,
+   "vacuum": true,
+   "cmvlirc9b": true,
+   "cmxzzwr4p": true,
+   "cmy01tm02": true,
+   "cmy03xmi7": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
-  "wifiName": "",
-  "nearby": "",
+  "wifiName": "matisse",
+  "nearby": "В шаговой доступности расположилась самая большая ледовая арена в мире - СКА арена. Неподалеку есть большой ТРЦ \"Радуга\" с множеством магазинов, ресторанов и кинотеатром. Если вам захочется погулять по огромному зеленому парку - это тоже сюда! Рядом с домом раскинулся Парк Победы, любимый многими горожанами.",
   "notes": "",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i09#6"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/matisse"
    },
    {
     "label": "Счетчики",
@@ -1209,6 +1232,31 @@
    }
   ],
   "order": 9,
+  "apt": "80",
+  "launch": "",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "ООО «УК «СЕРВИС-ИСТЕЙТ»",
+  "ukPhone": "+7(812)493-79-45",
+  "ukDispatch": "+7 (812) 600-22-00",
+  "ukEmail": "mail@service-kvs.ru",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/matisse"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/3-k._kvartira_116_m_3_krovati_3653245539?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJMSUF4MTlVeFhkNkl4dzFwIjt9wRZcxT8AAAA&guestsDetailed=%7B%22version%22%3A1%2C%22totalCount%22%3A2%2C%22adultsCount%22%3A2%2C%22children%22%3A%5B%5D%7D&checkIn=2027-02-01&checkOut=2027-02-28"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
