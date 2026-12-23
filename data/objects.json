@@ -562,7 +562,7 @@
   "guests": "4",
   "ceiling": "2,7",
   "floorsTotal": "25",
-  "view": "",
+  "view": "Вид из окна на парк",
   "amenities": {
    "balcony": true,
    "dishwasher": true,
