@@ -59,6 +59,11 @@
       "key": "cmxzzwr4p",
       "label": "Wi-fi",
       "icon": "sparkle"
+    },
+    {
+      "key": "cmy01tm02",
+      "label": "Вентилятор",
+      "icon": "star"
     }
   ]
 }
