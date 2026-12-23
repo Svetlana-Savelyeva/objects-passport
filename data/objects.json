@@ -1404,7 +1404,7 @@
   "id": "o-11",
   "num": "11",
   "name": "Высота",
-  "address": "Железнодорожный пр-кт, д 14 к 1, кв 1280",
+  "address": "Железнодорожный пр-кт, д 14 к",
   "city": "Санкт-Петербург",
   "district": "Невский • Левый берег",
   "districtColor": "#ceff9f",
@@ -1414,32 +1414,52 @@
   "nav": "https://yandex.ru/maps/-/CPtNj-YP",
   "metroLine": "Зеленый",
   "metro": "Ломоносовская",
-  "metroWalk": "",
+  "metroWalk": "10",
   "parking": "Бесплатная, нужно поискать место поблизости",
   "photoLink": "https://drive.google.com/file/d/1bl0urkrpwjUCSIWzntEolf8XF_zAwA1Y/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "34",
+  "rooms": "2",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
-  "floorsTotal": "",
-  "view": "",
-  "amenities": {},
+  "floorsTotal": "24",
+  "view": "Квартира находится на 17 этаже, отсюда можно любоваться видами большого города. Просторный балкон и панорамное остекление, только способствует этому.",
+  "amenities": {
+   "balcony": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": true,
+   "shower": true,
+   "flowheater": true,
+   "kettle": true,
+   "blackout": true,
+   "vacuum": true,
+   "cmvlirc9b": true,
+   "cmvlirs5z": true,
+   "cmxzzwr4p": true,
+   "cmy01tm02": true,
+   "cmy0azf1k": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
-  "wifiName": "",
-  "nearby": "",
+  "wifiName": "MerinoHome",
+  "nearby": "👨‍👩‍👧‍👦 Для отдыха с семьей:\n\nПросторные детские площадки во дворе (закрытые от посторонних и автомобилей дворы с чудесным выбором детских площадок)!\nЗахватывающий Дино Парк и аттракционы в парке им. Бабушкина\nЖивописный Ивановский карьер – идеальное место для прогулок и отдыха\n🏥 Для тех, кто приехал по делам:\n\nНИПНИ им. Бехтерева – ведущий научный институт\nСПб ГБУЗ Госпиталь для ветеранов войн и центр реабилитации\nЦентр физической культуры, спорта и здоровья Невского района\nСтадион \"Октябрьский\"",
   "notes": "",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i11"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/sky"
    },
    {
     "label": "Счетчики",
@@ -1451,7 +1471,7 @@
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Дополнительные комплекты постельного белья и полотенец лежат в диване в белых скубах. (Одеяло, 2 подушки, простынь, полотенца (все белье чистое, после прачечной)"
    },
    {
     "label": "Собственник",
@@ -1490,6 +1510,34 @@
    }
   ],
   "order": 11,
+  "apt": "1280",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "ООО «ГАЛЕРЕЯ УСЛУГ»",
+  "ukPhone": "+7 (812) 622-23-71",
+  "ukDispatch": "+7 (812) 614-01-04",
+  "ukEmail": "info@guspb.ru",
+  "ukApp": "",
+  "ukOffice": "г. Санкт-Петербург, Железнодорожный пр-кт, д. 14, корп. 1, стр. 1, пом. 41Н",
+  "ukNotes": "общий график работы организации — пн–пт с 10:00 до 17:00 (перерыв 13:00–14:00), выходные — сб и вс",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/sky"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_34_m_2_krovati_2373725243?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiI1WHVQYUVTOHhsb3RySFNUIjt9Do7_mj8AAAA&guestsDetailed=%7B%22version%22%3A1%2C%22totalCount%22%3A2%2C%22adultsCount%22%3A2%2C%22children%22%3A%5B%5D%7D&checkIn=2027-02-01&checkOut=2027-02-28"
+   }
+  },
+  "tasks": [],
+  "sleep": {
+   "bed160": 1,
+   "sofa": 1
+  },
   "secretFilled": [
    "access"
   ],
