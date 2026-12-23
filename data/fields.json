@@ -74,6 +74,11 @@
       "key": "cmy091b4t",
       "label": "Гигиенический душ",
       "icon": "drop"
+    },
+    {
+      "key": "cmy0azf1k",
+      "label": "Сушилка для белья",
+      "icon": "sun"
     }
   ]
 }
