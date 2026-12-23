@@ -54,6 +54,11 @@
       "key": "cmxzwb70o",
       "label": "Посудомойка",
       "icon": "drop"
+    },
+    {
+      "key": "cmxzzwr4p",
+      "label": "Wi-fi",
+      "icon": "sparkle"
     }
   ]
 }
