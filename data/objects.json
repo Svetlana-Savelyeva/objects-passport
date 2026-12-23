@@ -429,32 +429,46 @@
   "nav": "https://yandex.ru/maps/-/CPtNVUiy",
   "metroLine": "Зеленый",
   "metro": "Елизаровская",
-  "metroWalk": "",
+  "metroWalk": "10",
   "parking": "Бесплатная, нужно поискать место поблизости",
   "photoLink": "https://drive.google.com/file/d/1P7-ALfqX4rQWlEw0VMpGmoTZO_u7N0X6/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
+  "area": "36",
   "rooms": "1",
   "beds": "4",
   "guests": "4",
   "ceiling": "2,7",
-  "floorsTotal": "",
+  "floorsTotal": "11",
   "view": "Во двор. Двор закрыт от посторонних",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": true,
+   "ac": true,
+   "washer": true,
+   "dryer": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "bath": true,
+   "shower": true,
+   "kettle": true,
+   "blackout": true,
+   "cmvliqqrp": true,
+   "cmxzwb70o": true
+  },
+  "provider": "Ростелеком",
   "contract": "",
   "providerPhone": "",
-  "wifiName": "",
-  "nearby": "",
-  "notes": "",
+  "wifiName": "RT-5GPON-C258",
+  "nearby": "в 10 минутах пешком станция метро Елизаровская\n\n2 станции метро до Невского проспекта, площади Восстания (Московский вокзал)\nДля путешествующих на машине плюсом станет близость выезда на КАД (Кольцевая автомобильная дорога), что позволит доехать за 30 мин. до аэропорта \"Пулково\".",
+  "notes": "👨‍👩‍👧‍👦 Для отдыха с семьей:\n\nПросторные детские площадки во дворе( закрытые от посторонних и автомобилей дворы с чудесным выбором детских площадок)!\nЗахватывающий Дино Парк и аттракционы в парке им. Бабушкина\nЖивописный Ивановский карьер – идеальное место для прогулок и отдыха\n🏥 Для тех, кто приехал по делам:\n\nНИПНИ им. Бехтерева – ведущий научный институт\nСПб ГБУЗ Госпиталь для ветеранов войн и центр реабилитации\nЦентр физической культуры, спорта и здоровья Невского района\nСтадион \"Октябрьский\"",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i04#1"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/astra"
    },
    {
     "label": "Счетчики",
@@ -466,7 +480,7 @@
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Доп на диван в шкафу"
    },
    {
     "label": "Собственник",
@@ -505,19 +519,19 @@
    }
   ],
   "order": 4,
-  "apt": "",
+  "apt": "954",
   "launch": "",
   "checkIn": "15:00",
   "checkOut": "12:00",
   "payer": "",
   "netNotes": "",
-  "ukName": "",
-  "ukPhone": "",
+  "ukName": "ООО «Сэтл Управление Недвижимостью»",
+  "ukPhone": "+7 (812) 604-70-08",
   "ukDispatch": "",
-  "ukEmail": "",
+  "ukEmail": "info@setlgroup.ru",
   "ukApp": "",
-  "ukOffice": "",
-  "ukNotes": "",
+  "ukOffice": "г Санкт-Петербург, Приморский р-н, Ушаковская наб, д 3 к 1 стр 1, офис 514",
+  "ukNotes": "https://astramarine-spb.ru/",
   "listings": {
    "site": {
     "on": true,
