@@ -859,28 +859,45 @@
   "parking": "Бесплатная, проблем со свободными местами обычно нет",
   "photoLink": "https://drive.google.com/file/d/1KJ_fK0y04PbAyx-kTni0lDV_DSTj71iW/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "35",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
-  "floorsTotal": "",
-  "view": "",
-  "amenities": {},
-  "provider": "",
+  "floorsTotal": "11",
+  "view": "На тихую улицу",
+  "amenities": {
+   "balcony": true,
+   "washer": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "bath": true,
+   "shower": true,
+   "flowheater": true,
+   "coffee": true,
+   "kettle": true,
+   "blackout": true,
+   "cmvliqqrp": true,
+   "cmvlirs5z": true,
+   "cmxzzwr4p": true,
+   "cmy01tm02": true
+  },
+  "provider": "TP-Link",
   "contract": "",
   "providerPhone": "",
-  "wifiName": "",
-  "nearby": "",
+  "wifiName": "TP-Link_B32C_5G",
+  "nearby": "Есть спа салоны, магазины и торговые центры, различные кафе и пекарни. Ближайший крупный ТЦ Жемчужная Плаза, в 3 км. Помимо магазинов вы там найдете кинотеатр, несколько ресторанов, детский развлекательный центр.",
   "notes": "",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i07"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/green"
    },
    {
     "label": "Счетчики",
@@ -892,7 +909,7 @@
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Дополнительный комплект постельного белья и полотенец лежит под кроватью в в сером скубе. (Одеяло, 1 подушка, простынь, полотенца (все белье чистое, после прачечной)"
    },
    {
     "label": "Собственник",
@@ -931,6 +948,34 @@
    }
   ],
   "order": 7,
+  "apt": "138",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "ООО «Цивилизация»",
+  "ukPhone": "+7 (812) 363-49-77",
+  "ukDispatch": "+7 (812) 363-49-77 (доб. 1)",
+  "ukEmail": "info@setlgroup.ru",
+  "ukApp": "",
+  "ukOffice": "Адрес офиса: ул. Генерала Кравченко, д. 8, вход рядом с 20 парадной",
+  "ukNotes": "ЖК Солнечный город\n⚠️ Аварийно-диспетчерская служба, круглосуточно\n+7 (812) 363-49-77 (доб. 1)\n+7 (812) 363-49-56\n+7 (812) 347-51-10\n+7-911-031-32-65",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/green"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_35_m_2_krovati_3653165089?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJZSWJ0end4U0VsVEp4dkpMIjt90xNfRD8AAAA&guestsDetailed=%7B%22version%22%3A1%2C%22totalCount%22%3A2%2C%22adultsCount%22%3A2%2C%22children%22%3A%5B%5D%7D&checkIn=2027-02-01&checkOut=2027-02-28"
+   }
+  },
+  "tasks": [],
+  "sleep": {
+   "bed160": 1,
+   "sofa": 1
+  },
   "secretFilled": [
    "access"
   ],
