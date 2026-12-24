@@ -1767,18 +1767,19 @@
    "oven": true,
    "tv": true,
    "steamer": true,
-   "coffee": true
+   "coffee": true,
+   "cmxzzwr4p": true
   },
   "provider": "",
   "contract": "",
   "providerPhone": "",
-  "wifiName": "",
+  "wifiName": "RT-GPON-3332",
   "nearby": "",
   "notes": "Двуспальная кровать и раскладной диван (4 гостя). Балкон не утеплён. Совмещённый санузел. Гардеробной нет. Кофемашина рожковая. Есть питьевой фильтр и детская площадка во дворе. Удалённое заселение. Залог 5 000 ₽. Объект запущен 23.12.2024.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i14"
    },
    {
     "label": "Страница на сайте",
