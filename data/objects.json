@@ -5329,39 +5329,56 @@
   "metroLine": "Оранжевый",
   "metro": "Большевиков",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Бесплатная общественная парковка вокруг ЖК, мест немного.",
   "photoLink": "https://drive.google.com/file/d/1j6K-iW6zceEY7xJrf1U1CpZkoJTVxRkn/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "41",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": true,
+   "steamer": true,
+   "coffee": false,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
+  "provider": "Ростелеком",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Евро-2, 41 м², до 4 гостей: кровать 160×200 и раскладной диван 160×200. Окна на две стороны, меблированный балкон, 2 Smart TV. Залог 5000 ₽. Каталог Apart Sharing, 25.12.2026; ванна подтверждена описанием Алеан, точный объект по адресу и площади. Ссылки по таблице отдела продаж и OneTwoTrip.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i36"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/alba"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "В общем коридоре."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
@@ -5404,6 +5421,79 @@
    }
   ],
   "order": 36,
+  "apt": "69",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/alba"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_41_m_2_krovati_4420797977"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://spb.sutochno.ru/1914182"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13297386/merino_home_alba_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/sochetanie-stilia-i-komforta-kvartira-dlia-4-gostei/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/309472613/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/445870/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-alba-212467984-11206471"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/7091202416373535744/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/apartments-merino-home-alba"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/apartments-merino-home-alba-12490838"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1985283/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/hotels/rossiya/sankt-peterburg/merino_home_alba___merino_houm_alba_apartamenty/"
+   },
+   "zhilibyli": {
+    "on": true,
+    "url": "https://zhilibyli.ru/rossiya/leningradskaya-oblast/sankt-peterburg/apartamentykvartiry/kvartira-merino-home-alba"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
