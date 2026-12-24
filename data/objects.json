@@ -4494,20 +4494,34 @@
   "parking": "Бесплатная, нужно поискать место поблизости. Либо заехать под шлагбаум. Доступ у Евгения",
   "photoLink": "https://drive.google.com/file/d/1Lqhi0VIDkb4RRtpvRktk2Q0qDsZsFVNP/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "35",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
-  "floorsTotal": "",
+  "floorsTotal": "21",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": true,
+   "kettle": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Евро-2, ЖК More, Балтийская жемчужина. Кровать 160×200, диван 140×200, лоджия с креслом и диванчиком, 2 ТВ, колонка Алиса, фильтр для питьевой воды, кофеварка. Каталог Apart Sharing почти пуст: часы и состав гостей взяты из него, оснащение и площадь подтверждены объявлениями Merino Home на Квартирке №489239 и Циане №333734913. Залог в каталоге 0 ₽, в объявлении упоминается залог — уточнить. Сверено 25.12.2026.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -4566,6 +4580,51 @@
    }
   ],
   "order": 31,
+  "apt": "808",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_35_m_2_krovati_8260276873"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2384247"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/siena-ot-merino-nome-2-evpo-kvartipa-v-covpemennom-zhk-more-v-paione-baltiiskaia-zhemchuzhina/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/333734913/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/489239/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.ru/market/product/merino-home-siena-212467984-16671025"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/7899066909453212160/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
