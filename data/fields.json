@@ -206,14 +206,14 @@
       "name": "ЖилиБыли",
       "mono": "ЖБ",
       "tone": "o",
-      "logo": "icons/platform-zhilibyli.svg"
+      "logo": "icons/platform-zhilibyli.svg?v=1"
     },
     {
       "key": "domiksmart",
       "name": "DomikSmart",
       "mono": "DS",
       "tone": "g",
-      "logo": "icons/platform-domiksmart.svg"
+      "logo": "icons/platform-domiksmart.svg?v=1"
     }
   ]
 }
