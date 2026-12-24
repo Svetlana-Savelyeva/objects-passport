@@ -1747,7 +1747,7 @@
   "nav": "https://yandex.ru/maps/-/CPtNz-ir",
   "metroLine": "Красный",
   "metro": "пр. Ветеранов",
-  "metroWalk": "",
+  "metroWalk": "104",
   "parking": "Бесплатная, нужно поискать место поблизости",
   "photoLink": "https://drive.google.com/file/d/18i1sf0iVeeHGYyeG7hW3TIV1_tu2JqvR/view?usp=drive_link",
   "extraLink": "",
@@ -1765,26 +1765,17 @@
    "ac": true,
    "washer": true,
    "oven": true,
-   "microwave": true,
    "tv": true,
-   "hairdryer": true,
-   "elevator": true,
-   "bath": true,
    "steamer": true,
    "coffee": true,
-   "kettle": true,
-   "vacuum": true,
-   "cmvlirs5z": true,
-   "cmxzwb70o": true,
-   "cmxzzwr4p": true,
-   "cmy0azf1k": true
+   "cmxzzwr4p": true
   },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "RT-GPON-3332",
   "nearby": "",
-  "notes": "Двуспальная кровать и раскладной диван (4 гостя). Балкон не утеплён. Совмещённый санузел. Гардеробной нет. Кофемашина рожковая. Есть питьевой фильтр и детская площадка во дворе. Удалённое заселение. Залог 5 000 ₽. Объект запущен 23.12.2024.",
+  "notes": "Двуспальная кровать и раскладной диван (4 гостя). Балкон не утеплён. Совмещённый санузел. Гардеробной нет. Кофемашина рожковая. Есть питьевой фильтр и детская площадка во дворе. Удалённое заселение. Залог 5 000 ₽. Объект запущен 23.12.2024.\nДо метро «Проспект Ветеранов» пешком 9 км (1 ч 44 мин по Яндекс Картам, 24.12.2026), лучше ехать транспортом.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -1843,12 +1834,12 @@
    }
   ],
   "order": 14,
-  "apt": "",
+  "apt": "210",
   "launch": "2024-12",
   "checkIn": "15:00",
   "checkOut": "12:00",
   "payer": "",
-  "netNotes": "",
+  "netNotes": "Интернет есть; провайдер в каталоге не указан.",
   "ukName": "ООО ТВС",
   "ukPhone": "+7 992 192 02 53",
   "ukDispatch": "8 (812) 240-28-28",
@@ -1856,12 +1847,26 @@
   "ukApp": "",
   "ukOffice": "СПб, пр. Ветеранов, д. 200, вход со двора",
   "ukNotes": "Работа: Пн–Пт 9:00–18:00; обед 13:00–14:00. Приём граждан: Вт 10:00–15:00, Чт 16:00–20:00.",
-  "listings": {},
-  "tasks": [],
-  "sleep": {
-   "bed160": 1,
-   "sofa": 1
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/aurora"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_32_m_2_krovati_4549410508"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://spb.sutochno.ru/1950344"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13161440/merino_home_aurora_apartments/"
+   }
   },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
