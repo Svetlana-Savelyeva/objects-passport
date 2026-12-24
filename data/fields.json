@@ -80,5 +80,123 @@
       "label": "Сушилка для белья",
       "icon": "sun"
     }
+  ],
+  "platforms": [
+    {
+      "key": "site",
+      "name": "Наш сайт",
+      "mono": "М",
+      "tone": "ink",
+      "logo": "icons/merino-logo.svg"
+    },
+    {
+      "key": "avito",
+      "name": "Авито",
+      "mono": "А",
+      "tone": "g",
+      "logo": "icons/platform-avito.svg"
+    },
+    {
+      "key": "sutochno",
+      "name": "Суточно.ру",
+      "mono": "С",
+      "tone": "o",
+      "logo": "icons/platform-sutochno.svg"
+    },
+    {
+      "key": "ostrovok",
+      "name": "Островок",
+      "mono": "О",
+      "tone": "b",
+      "logo": "icons/platform-ostrovok.svg"
+    },
+    {
+      "key": "yandex",
+      "name": "Яндекс Путешествия",
+      "mono": "Я",
+      "tone": "o",
+      "logo": "icons/platform-yandex.svg"
+    },
+    {
+      "key": "tbank",
+      "name": "Т-Путешествия",
+      "mono": "Т",
+      "tone": "t",
+      "logo": "icons/platform-tbank.svg"
+    },
+    {
+      "key": "cian",
+      "name": "Циан",
+      "mono": "Ц",
+      "tone": "b",
+      "logo": "icons/platform-cian.svg"
+    },
+    {
+      "key": "h101",
+      "name": "101Hotels",
+      "mono": "101",
+      "tone": "t"
+    },
+    {
+      "key": "otello",
+      "name": "Отелло",
+      "mono": "От",
+      "tone": "g"
+    },
+    {
+      "key": "kvartirka",
+      "name": "Квартирка",
+      "mono": "Кв",
+      "tone": "b",
+      "logo": "icons/platform-kvartirka.svg"
+    },
+    {
+      "key": "vk",
+      "name": "ВКонтакте",
+      "mono": "ВК",
+      "tone": "b",
+      "logo": "icons/platform-vk.svg"
+    },
+    {
+      "key": "yandex-realty",
+      "name": "Яндекс Недвижимость",
+      "mono": "ЯН",
+      "tone": "o",
+      "logo": "icons/platform-yandex-realty.svg"
+    },
+    {
+      "key": "bronevik",
+      "name": "Bronevik",
+      "mono": "Br",
+      "tone": "o",
+      "logo": "icons/platform-bronevik.svg"
+    },
+    {
+      "key": "onetwotrip",
+      "name": "OneTwoTrip",
+      "mono": "OTT",
+      "tone": "t",
+      "logo": "icons/platform-onetwotrip.svg"
+    },
+    {
+      "key": "tvil",
+      "name": "ТВИЛ",
+      "mono": "ТВ",
+      "tone": "o",
+      "logo": "icons/platform-tvil.svg"
+    },
+    {
+      "key": "alean",
+      "name": "Алеан",
+      "mono": "Ал",
+      "tone": "b",
+      "logo": "icons/platform-alean.svg"
+    },
+    {
+      "key": "arendago",
+      "name": "ArendaGo",
+      "mono": "AG",
+      "tone": "g"
+    }
   ]
 }
