@@ -4155,40 +4155,51 @@
   "parking": "Платная, но можно попробовать заехать во двор под арку. Тогда бесплатно",
   "photoLink": "https://drive.google.com/file/d/1Zw9jgnxuqsxJFzGxVUQHgl1EAwpesjSs/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "50",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "boiler": true,
+   "dishwasher": false,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "iron": true,
+   "bath": true,
+   "coffee": true,
+   "cctv": false
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Однокомнатная квартира 50 м², до 4 гостей; кровать 160×200, отдельный кабинет. Окна на восток, на улицу. Проектор, кофемашина, духовка, фильтр-кувшин, большой шкаф. Залог 5 000 ₽. Сверено 25.12.2026 по Apart Sharing; ссылки по таблице отдела продаж. Ванна с душевой стойкой подтверждена фото 404.jpg.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i29"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/alice"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода: за унитазом. Электричество: в коридоре около входной двери."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В зеркальном шкафу, 2 скуба."
    },
    {
     "label": "Собственник",
@@ -4227,11 +4238,11 @@
    }
   ],
   "order": 29,
-  "apt": "",
-  "launch": "",
-  "checkIn": "",
-  "checkOut": "",
-  "payer": "",
+  "apt": "1",
+  "launch": "2024-12",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "Собственник",
   "netNotes": "",
   "ukName": "",
   "ukPhone": "",
@@ -4248,6 +4259,50 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_50_m_2_krovati_4580668153"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1950310"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13161445/merino_home_alice_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/kvartira-v-tsentre-goroda-s-otdelnym-kabinetom/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/311877787/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/445812/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-alice-212467984-13069089"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/8026832239038688256/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-serpukhovskaya-street-25"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1985166/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/hotels/rossiya/sankt-peterburg/merino_home_alice___merino_houm_elis_apartamenty/#!/?tab=descriptions"
+   },
+   "zhilibyli": {
+    "on": true,
+    "url": "https://zhilibyli.ru/rossiya/leningradskaya-oblast/sankt-peterburg/apartamentykvartiry/apartamenty-merino-home-alice"
    }
   },
   "tasks": [],
