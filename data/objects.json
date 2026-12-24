@@ -2727,32 +2727,51 @@
   "nav": "https://yandex.ru/maps/-/CPtb4R5G",
   "metroLine": "Зеленый",
   "metro": "Приморская",
-  "metroWalk": "",
+  "metroWalk": "47",
   "parking": "Бесплатная, нужно поискать место поблизости",
   "photoLink": "https://drive.google.com/file/d/1Cl3aZRmExU4y_h7sUz7k0gbVobalRass/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "36",
+  "rooms": "1",
+  "beds": "6",
+  "guests": "6",
   "ceiling": "",
-  "floorsTotal": "",
-  "view": "",
-  "amenities": {},
-  "provider": "",
+  "floorsTotal": "17",
+  "view": "На Финский залив, первая линия",
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": false,
+   "ac": false,
+   "washer": true,
+   "oven": false,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": true,
+   "coffee": false,
+   "kettle": true,
+   "cctv": false,
+   "cmvlirs5z": true,
+   "cmxzzwr4p": true,
+   "cmy0azf1k": true
+  },
+  "provider": "Ростелеком",
   "contract": "",
   "providerPhone": "",
-  "wifiName": "",
-  "nearby": "",
-  "notes": "",
+  "wifiName": "MerinoHome",
+  "nearby": "Первая линия Финского залива; набережная в 3 минутах пешком по данным сайта. Выезд на ЗСД — около 2 минут на автомобиле. Продуктовые магазины, кафе и аптеки в районе.",
+  "notes": "ЖК «Морская набережная. Бульвар». Евро-двухкомнатная квартира: отдельная спальня и кухня-гостиная. Двуспальная кровать 160×200 и 2 раскладных дивана 140×200. Большой балкон с видом на Финский залив. Совмещённый санузел с ванной. Залог 5 000 ₽. До метро «Приморская» пешком 3,6 км (47 минут по Яндекс Картам, 24.12.2026), на автобусе около 20 минут по каталогу. Кувшин-фильтр в каталоге указан как ожидаемый — наличие уточнить; утюг подтверждён, отпариватель указан на сайте, но в каталоге не подтверждён.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i23"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/volna"
    },
    {
     "label": "Счетчики",
@@ -2764,7 +2783,7 @@
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Чистое бельё, полотенца и комплект для каждого дивана в серых скубах: для одного дивана в шкафу, для второго на шкафу в спальне. Скубы закрыты стяжками."
    },
    {
     "label": "Собственник",
@@ -2803,6 +2822,73 @@
    }
   ],
   "order": 23,
+  "apt": "463",
+  "launch": "2022-07",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "УК ЛЖС",
+  "ukPhone": "+7 812 334-68-04",
+  "ukDispatch": "+7 812 325-35-35",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/volna"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_36_m_3_krovati_8036238929"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://spb.sutochno.ru/2298242"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13871141/merino_home_tanets_voln_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-tanets-voln-uiutnaia-kvartira-s-vidom-na-finskii-zaliv/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/329486489/"
+   },
+   "otello": {
+    "on": true
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/481796/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-tanets-voln-212467984-15353107"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4238769470012645888/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start/?hotel_id=892966"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2126757/"
+   }
+  },
+  "tasks": [],
+  "sleep": {
+   "bed160": 1,
+   "sofa": 2
+  },
   "secretFilled": [
    "access"
   ],
