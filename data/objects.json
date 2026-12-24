@@ -4330,40 +4330,52 @@
   "parking": "Платная",
   "photoLink": "https://drive.google.com/file/d/1NwTPOmU_hS2dzA01KXfGN_ZJjorqak38/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "13",
+  "rooms": "Студия",
+  "beds": "2",
+  "guests": "2",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": false,
+   "boiler": true,
+   "dishwasher": false,
+   "ac": false,
+   "washer": false,
+   "oven": false,
+   "tv": true,
+   "shower": true,
+   "steamer": true,
+   "coffee": false,
+   "cctv": false
+  },
+  "provider": "СкайНет",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Компактная двухуровневая студия 13 м² на Рубинштейна, апартамент 9. Двуспальное место на втором уровне, до 2 гостей. Совмещённый санузел с душем; бойлер в общем коридоре, отпариватель, Smart TV. Залог 5 000 ₽. Сверено 25.12.2026 по Apart Sharing; ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i30"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/proza"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Не снимаем (каталог Apart Sharing)."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Нет."
    },
    {
     "label": "Собственник",
@@ -4402,6 +4414,63 @@
    }
   ],
   "order": 30,
+  "apt": "38, апартамент 9",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/proza"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_13_m_1_krovat_7684772016"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2173584"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13437583/merino_home_proza_flat/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/322455396/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/466200/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-proza-212467984-13063700"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/6184002719627129088/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=763657"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2064755/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
