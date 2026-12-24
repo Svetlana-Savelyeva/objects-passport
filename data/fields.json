@@ -135,13 +135,15 @@
       "key": "h101",
       "name": "101Hotels",
       "mono": "101",
-      "tone": "t"
+      "tone": "t",
+      "logo": "icons/platform-h101.svg"
     },
     {
       "key": "otello",
       "name": "Отелло",
       "mono": "От",
-      "tone": "g"
+      "tone": "g",
+      "logo": "icons/platform-otello.svg"
     },
     {
       "key": "kvartirka",
@@ -196,7 +198,8 @@
       "key": "arendago",
       "name": "ArendaGo",
       "mono": "AG",
-      "tone": "g"
+      "tone": "g",
+      "logo": "icons/platform-arendago.svg"
     }
   ]
 }
