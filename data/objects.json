@@ -7030,43 +7030,56 @@
   "metroLine": "Красный",
   "metro": "пр. Ветеранов",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Гостевые места у ЖК или платная парковка неподалёку.",
   "photoLink": "https://drive.google.com/file/d/1Xs0nDfVV68X7zaOu3Eo1Em4nR3JQwAH2/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
+  "area": "25",
+  "rooms": "Студия",
   "beds": "",
-  "guests": "",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "shower": true,
+   "coffee": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Студия 25 м², окна на запад, балкон. Кровать 140×200 и раскладной диван; каталог указывает 3–4 гостя, настройки 4, сайт 3 спальных места. Размер дивана и вместимость уточнить. Залог 5000 ₽. Каталог Apart Sharing, 25.12.2026; душ, Wi-Fi подтверждены официальной страницей merinohome.ru/blueberry. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i46"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/blueberry"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Над унитазом справа и общий коридор (в каталоге оба обозначены как свет; уточнить)."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В шкафу."
    },
    {
     "label": "Собственник",
@@ -7105,6 +7118,75 @@
    }
   ],
   "order": 46,
+  "apt": "1160",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "Собственник",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/blueberry"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25_m_47_et._4037431125"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1775621"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid11295371/merino_home_blueberry_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-blueberry/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/302463091/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/457524/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-blueberry-212467984-10772330"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/832597357288128256/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-blueberry-apartments-merino-home-blueberry"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-9368931"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1914283/"
+   },
+   "zhilibyli": {
+    "on": true,
+    "url": "https://zhilibyli.ru/rossiya/leningradskaya-oblast/sankt-peterburg/apartamentykvartiry/kvartira-merino-home-blueberry"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
