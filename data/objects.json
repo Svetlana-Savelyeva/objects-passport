@@ -5695,43 +5695,59 @@
   "metroLine": "Синий",
   "metro": "Московская",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Бесплатная общественная парковка вокруг ЖК.",
   "photoLink": "https://drive.google.com/file/d/1p4OgZDNwz5FhXZplZlz3dO99zNZP2PUh/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "35",
+  "rooms": "1",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": false,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "shower": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Однокомнатная квартира в ЖК «Q-мир», 3 гостя: двуспальная кровать и раскладное кресло. Окна на юго-запад, большой панорамный балкон, гардеробная. Залог 5000 ₽. Каталог Apart Sharing, 25.12.2026: 35 м²; объявление Циан 291643695 указывает 38 м², площадь требует сверки. Душевая кабина, микроволновка, чайник, фен, Wi-Fi подтверждены тем же объявлением. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i38"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/qmir"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — над унитазом (люк открывается туго), электричество — на общей лестничной клетке."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В гардеробной."
    },
    {
     "label": "Собственник",
@@ -5770,6 +5786,75 @@
    }
   ],
   "order": 38,
+  "apt": "810",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/qmir"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_38m_1619et._3364877470"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1607168"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid10671609/merino_home_qmir_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-q-mir/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/291643695/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-389135.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?w=product-212467984_9550716%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.ya.ru/offer/3614645873903292928/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-merino-home-on-the-1st-preport-passage"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-8274435"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1743878/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/sankt_peterburg/moskovskij_rajon/merino_home_qmir_apartamenty/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
