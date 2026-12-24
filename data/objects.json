@@ -7968,43 +7968,58 @@
   "metroLine": "Зеленый",
   "metro": "Ломоносовская",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Гостевые места рядом с ЖК, либо платная парковка неподалёку.",
   "photoLink": "https://drive.google.com/file/d/1xj6exYqNOwyHzY7RXNfVm1JMS8Wo2jup/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
+  "area": "35",
+  "rooms": "1",
   "beds": "",
-  "guests": "",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
-  "view": "",
-  "amenities": {},
+  "view": "Восток, панорамный балкон",
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "bath": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: евро-2, 35 м², максимум 4 гостя, кровать и раскладной диван; сайт указывает 3 спальных места (кровать 160 см и небольшой диван), количество спальных мест уточнить. Совмещённый санузел с ванной (официальный сайт). Капсульная кофемашина Nespresso, питьевой фильтр. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i52"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/japandi"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — скрытый люк над унитазом; электричество — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сентябрь 2025, актуальность уточнять)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В шкафу"
    },
    {
     "label": "Собственник",
@@ -8043,6 +8058,75 @@
    }
   ],
   "order": 52,
+  "apt": "474",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "Собственник",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/japandi"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_35_m_1317_et._4324846603"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1960301"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13161438/merino_home_japandi_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/sovremennost-v-kazhdoi-detali-kvartiry-metro-v-10-minutakh-khodby/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/312054588/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/457900/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-japandi-212467984-13084882"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/8995279556758156800/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-japandi-apartments-merino-home-japandi"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1985347/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/hotels/rossiya/sankt-peterburg/merino_home___merino_houm_na_farforovskoy_7_2_apartamenty/"
+   },
+   "zhilibyli": {
+    "on": true,
+    "url": "https://zhilibyli.ru/rossiya/leningradskaya-oblast/sankt-peterburg/apartamentykvartiry/apartamenty-merino-home-japandi"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
