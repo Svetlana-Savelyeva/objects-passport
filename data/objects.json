@@ -6048,44 +6048,58 @@
   "nav": "https://yandex.ru/maps/-/CPtbm2oo",
   "metroLine": "Синий",
   "metro": "Электросила",
-  "metroWalk": "",
+  "metroWalk": "15",
   "parking": "Бесплатная, нужно поискать место поблизости. Чтобы проехать через шлагбаум позвоните Евгению.",
   "photoLink": "https://drive.google.com/file/d/1va5sk8AH1eS2DOBWajGl-otZVDpKR5Fy/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "37",
+  "rooms": "2",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": false,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "shower": true,
+   "coffee": false,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "ЖК ID Парк Победы, 2 изолированные комнаты, 37 м², до 4 гостей: кровать 160×200 и диван для двоих. Окна на восток и юг, открытый балкон, совмещённый санузел с душевой кабиной. Фильтр-кувшин, замена картриджа (по каталогу). Залог 5000 ₽. Каталог Apart Sharing, 25.12.2026; 15 мин до Электросилы, фен и Wi-Fi подтверждены официальной страницей merinohome.ru/fiato. Ссылки по актуальной строке FIATO, не исторической GRAFFIT.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i40"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/fiato"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Два места счётчиков воды: ванная и кухня."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В шкафу в спальне."
    },
    {
     "label": "Собственник",
@@ -6124,6 +6138,71 @@
    }
   ],
   "order": 40,
+  "apt": "145",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/fiato"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_37_m_2_krovati_7492224013"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2108776"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13387599/merino_home_fiato_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-fiato/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/319506293"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/460336/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-fiato-212467984-13082994"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4433077432249023232/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-reshetnikov-street"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2041958/"
+   },
+   "zhilibyli": {
+    "on": true,
+    "url": "https://zhilibyli.ru/rossiya/leningradskaya-oblast/sankt-peterburg/apartamentykvartiry/kvartira-merino-home-fiato"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
