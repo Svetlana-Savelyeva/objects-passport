@@ -3468,28 +3468,40 @@
   "parking": "Платная",
   "photoLink": "https://drive.google.com/file/d/15g27svZs6yek5uE-dGH3-DHUC0sZPZkK/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "15",
+  "rooms": "Студия",
+  "beds": "2",
+  "guests": "2",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": false,
+   "boiler": false,
+   "dishwasher": false,
+   "ac": false,
+   "washer": false,
+   "oven": false,
+   "tv": true,
+   "shower": true,
+   "steamer": true,
+   "coffee": false,
+   "cctv": false
+  },
+  "provider": "Ростелеком",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Компактная студия 15 м² в историческом доме на ул. Рубинштейна, апартамент 4, двуспальное место на втором ярусе. Размещение максимум 2 гостей. Совмещённый санузел с душевой; отпариватель в ящике тумбы напротив дивана. Детская площадка через арку. Парковка платная; доступ во двор требует отдельного согласования. Залог 5 000 ₽. Сверено 24.12.2026 по Apart Sharing, ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i25"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/Dovlatov"
    },
    {
     "label": "Счетчики",
@@ -3540,6 +3552,71 @@
    }
   ],
   "order": 25,
+  "apt": "38, апартамент 4",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "УК «Центральный округ»",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/Dovlatov"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_15_m_1_krovat_7396607523"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2078600"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13365750/merino_home_dovlatov_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/studiia-v-samom-tsentre-goroda-411148006/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/318681045"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/457531/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-dovlatov-212467984-13068747"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/3623078457118350080/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=763657"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12151676"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2041930/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
