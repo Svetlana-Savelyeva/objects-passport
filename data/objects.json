@@ -1558,27 +1558,39 @@
   "metroLine": "Красный",
   "metro": "Балтийская",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Бесплатная общественная парковка вокруг ЖК (по каталогу Apart Sharing).",
   "photoLink": "https://drive.google.com/file/d/1u8A05ye35VIwLNlvR-XXhpgAQcznAzyP/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "40",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "bath": true,
+   "coffee": true,
+   "cctv": false
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "ЖК «Галактика». Евро-двухкомнатная квартира: отдельная спальня и кухня-гостиная. Кровать 160×200 и раскладной диван; 4 гостя. Раздельный санузел, ванна. Детская площадка во дворе. Залог 5 000 ₽. Сведения из каталога Apart Sharing, сверено 24.12.2026.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i12"
    },
    {
     "label": "Страница на сайте",
@@ -1594,7 +1606,7 @@
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Чехлы в шкафу или под кроватью (по каталогу)."
    },
    {
     "label": "Собственник",
@@ -1633,6 +1645,25 @@
    }
   ],
   "order": 12,
+  "apt": "735",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "Собственник",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "+7 812 348-34-59",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {},
+  "tasks": [],
+  "sleep": {
+   "bed160": 1,
+   "sofa": 1
+  },
   "secretFilled": [
    "access"
   ],
