@@ -5874,40 +5874,54 @@
   "nav": "https://yandex.ru/maps/-/CPtbi83W",
   "metroLine": "Синий",
   "metro": "Удельная",
-  "metroWalk": "",
+  "metroWalk": "15",
   "parking": "Бесплатная, нужно поискать место поблизости. Чтобы проехать через шлагбаум позвоните Евгению.",
   "photoLink": "https://drive.google.com/file/d/17JSSK5wILWXnp6_armMTeOMszufZqTrb/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "33",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": false,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "bath": true,
+   "coffee": false,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Евро-2 в ЖК «Панорама Парк Сосновка», 33 м², 4 гостя: двуспальная кровать и диван 120×193 см. Окна на запад во двор, панорамный балкон. Залог 5000 ₽. Каталог Apart Sharing, 25.12.2026; ванна, фен, Wi-Fi и 15 мин до Удельной подтверждены официальной страницей merinohome.ru/dzen (в таблице продаж ссылка на другой объект Мокко). Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i39"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/dzen"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — в санузле, люк над стиральной машиной; электричество — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
@@ -5950,6 +5964,71 @@
    }
   ],
   "order": 39,
+  "apt": "825",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/dzen"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_33m_912et._3429048608"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1628179"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid10850688/merino_home_dzen_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/39-dzen/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/293425130/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-390145.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?w=product-212467984_9551290%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.ya.ru/offer/1652086651697115392/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-manchester-street-3-building-2"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1759874/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/sankt_peterburg/vyborgskij_rajon/merino_home_na_manchesterskoj_apartamenty/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
