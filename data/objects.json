@@ -3297,31 +3297,43 @@
   "metroLine": "Фиолетовый",
   "metro": "Обводный канал",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Бесплатная общественная парковка на территории ЖК (каталог Apart Sharing).",
   "photoLink": "https://drive.google.com/file/d/1bJ0AIwgvARSBEQ2Cnr3S2UpmFxn_2qR9/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "32",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": false,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "bath": true,
+   "coffee": true,
+   "cctv": false
+  },
+  "provider": "Етелеком",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Однокомнатная евро-двушка 32 м², двуспальная кровать и раскладной диван, 4 гостя. Совмещённый санузел с ванной. Залог 5 000 ₽. Сверено 24.12.2026 по Apart Sharing; ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i24"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/verde"
    },
    {
     "label": "Счетчики",
@@ -3333,7 +3345,7 @@
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Чехол с дополнительным бельём в шкафу спальни (каталог Apart Sharing)."
    },
    {
     "label": "Собственник",
@@ -3372,6 +3384,67 @@
    }
   ],
   "order": 24,
+  "apt": "272",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/verde"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_32_m_2_krovati_7780804076"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2210227"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13671679/merino_home_verde_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-uiutnaia-2-evro-kvartira-na-ligovskom-242-sochetanie-istoricheskogo-tsentra-i-sovremennoi-zastroiki-2-stantsii-metro-v-peshei-dostupnosti/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/325017492/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/484824/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-verde-212467984-14476944"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/7792129286254546944/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start/?hotel_id=867506"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2080959/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
