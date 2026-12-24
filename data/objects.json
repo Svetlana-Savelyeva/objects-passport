@@ -1871,6 +1871,38 @@
    "cian": {
     "on": true,
     "url": "https://spb.cian.ru/rent/flat/312055037/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/445855/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-aurora-212467984-13064167"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/750781006486498560/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=731042"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12184809"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1981148/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://m.alean.ru/hotels/rossiya/sankt-peterburg/merino_home_aurora___merino_houm_avrora_apartamenty/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/a9ba13ca-9229-4bc1-a102-3d9058f94242"
    }
   },
   "tasks": [],
