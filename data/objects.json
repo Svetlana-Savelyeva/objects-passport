@@ -1863,6 +1863,14 @@
    "ostrovok": {
     "on": true,
     "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13161440/merino_home_aurora_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/uiutnaia-kvartira-dlia-4-gostei/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/312055037/"
    }
   },
   "tasks": [],
