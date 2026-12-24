@@ -4821,43 +4821,55 @@
   "metroLine": "Зеленый",
   "metro": "Ломоносовская",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Гостевые места рядом с ЖК или платная парковка неподалёку.",
   "photoLink": "https://drive.google.com/file/d/1N8Y0O1UY4mozb3TIXW50vxOa0FNzWp-p/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
+  "area": "35",
+  "rooms": "1",
   "beds": "",
-  "guests": "",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "bath": true,
+   "steamer": true,
+   "coffee": true,
+   "cctv": false
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Евро-2, 35 м², окна на восток, закрытый двор и детская площадка. Капсульная кофемашина, фильтр-кувшин, Smart TV, отпариватель. Залог 5 000 ₽. В каталоге в строке «Спальные места» указано 5 гостей, но максимальная вместимость в настройках — 4 гостя; уточнить состав мест. Провайдер не заполнен. Сверено 25.12.2026 по Apart Sharing; ссылки по таблице отдела продаж. Ванна подтверждена фото 411.jpg.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i33"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/Mint"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода: в ванной; электричество в общем коридоре."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В шкафу, без скубов."
    },
    {
     "label": "Собственник",
@@ -4896,6 +4908,67 @@
    }
   ],
   "order": 33,
+  "apt": "366",
+  "launch": "2024-12",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "Сайт УК: https://uk-pulse.ru",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/Mint"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_35_m_2_krovati_4580932085"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1950330"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13161444/merino_home_mint_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/kvartira-dlia-4-gostei-v-10-minutakh-peshkom-ot-metro/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/315641060"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/445824/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-mint-212467984-13064215"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/5826869333211646720/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-7-farforovskaya-street-building-2"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1985180/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
