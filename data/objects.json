@@ -7380,43 +7380,56 @@
   "metroLine": "Красный",
   "metro": "пр. Ветеранов",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Гостевые места у ЖК или платная парковка неподалёку.",
   "photoLink": "https://drive.google.com/file/d/1VUDlhefVDP51h5yVmVs3Njn0gmo5i_Ja/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "shower": true,
+   "coffee": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
+  "provider": "Смартхоум",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Студия 25 м², до 3 гостей: кровать 140×200 и раскладное кресло. Окна на восток, просторный балкон. Рожковая Delonghi, питьевой фильтр, проточник. Залог 5000 ₽. Каталог Apart Sharing, 25.12.2026; душ и Wi-Fi подтверждены страницей merinohome.ru/mandarin. Ссылки по таблице отдела продаж, ссылка Bronevik на Янтарь исключена.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i48"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/mandarin"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — над унитазом, электричество — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В шкафу прихожей наверху."
    },
    {
     "label": "Собственник",
@@ -7455,6 +7468,67 @@
    }
   ],
   "order": 48,
+  "apt": "837",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "Собственник",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/mandarin"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25_m_2_krovati_4037339036"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1776469"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid11295180/merino_home_mandarin_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-mandarin/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/302463685/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/457905/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-mandarin-212467984-10772393"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/8508385325473032960/"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-9368933"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1914312/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
