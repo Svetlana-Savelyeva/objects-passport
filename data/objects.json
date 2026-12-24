@@ -6674,40 +6674,53 @@
   "nav": "https://yandex.ru/maps/-/CPtbqVjv",
   "metroLine": "Синий",
   "metro": "Удельная",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "15",
+  "parking": "Бесплатная общественная парковка вокруг ЖК.",
   "photoLink": "https://drive.google.com/file/d/1VTBMVLLdq9p-EwHOm0rR9Ot7SqrDL063/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "53",
+  "rooms": "2",
+  "beds": "6",
+  "guests": "6",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "bath": true,
+   "coffee": false,
+   "cctv": true
+  },
+  "provider": "SkyNet",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "2-комнатная, 53 м², 6 гостей: кровать 140×200 и два раскладных дивана. Окна на запад и юго-восток, балкон. Залог 10000 ₽. Раздельный санузел, проточный водонагреватель, фильтр в кране. Каталог Apart Sharing, 25.12.2026; ванна, фен, 15 мин до Удельной — официальная страница merinohome.ru/orange. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i44"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/orange"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — туалет справа от унитаза, пластиковый люк; кухня у раковины, люк-плитка нажимной. Электричество и тепло — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
@@ -6750,9 +6763,9 @@
    }
   ],
   "order": 44,
-  "apt": "",
-  "checkIn": "",
-  "checkOut": "",
+  "apt": "1238",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
   "payer": "",
   "netNotes": "",
   "ukName": "",
@@ -6774,6 +6787,57 @@
    }
   ],
   "sleep": {},
+  "launch": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/orange"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_53m_1212et._3940992251"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1759267"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13110841/merino_home_orange_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-orange/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/301017957/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/445879/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-orange-212467984-10772234"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4917655602926479872/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-manchester-street-3-building-2"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1911154/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/sankt_peterburg/vyborgskij_rajon/merino_home_na_manchesterskoj_apartamenty/"
+   }
+  },
   "secretFilled": [
    "access"
   ],
