@@ -3636,32 +3636,44 @@
   "nav": "https://yandex.ru/maps/-/CPtbeIMc",
   "metroLine": "Оранжевый",
   "metro": "Большевиков",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "27",
+  "parking": "Гостевые парковочные места рядом с жилым комплексом.",
   "photoLink": "https://drive.google.com/file/d/12IzToG69jXyKvSWdsDtLOr4huLCdhPjF/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": false,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "shower": true,
+   "coffee": false,
+   "cctv": false
+  },
+  "provider": "AT-HOME",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Студия 25 м², двуспальная кровать и раскладной диванчик; максимум 3 гостя. Закрытый двор с детскими площадками, неутеплённый балкон. Залог 5 000 ₽. Сверено 25.12.2026 по Apart Sharing; ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i26"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/grey"
    },
    {
     "label": "Счетчики",
@@ -3673,7 +3685,7 @@
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Скубы на шкафу, подушки в шкафу."
    },
    {
     "label": "Собственник",
@@ -3712,6 +3724,67 @@
    }
   ],
   "order": 26,
+  "apt": "1502",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "Собственник",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/grey"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25_m_2_krovati_4612576195"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1966886"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13285051/flat_merino_home_grey/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/studiia-v-sovremennom-zhk-dlia-4-gostei/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/313240087/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/445864/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-grey-212467984-13068922"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/9223183530549696768/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1985162/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/hotels/rossiya/sankt-peterburg/merino_home_grey___merino_houm_grey_apartamenty/#!/?tab=descriptions"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
