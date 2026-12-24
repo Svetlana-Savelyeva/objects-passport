@@ -8492,44 +8492,61 @@
   "nav": "https://yandex.ru/maps/-/CPtbyS5z",
   "metroLine": "Зеленый",
   "metro": "Ломоносовская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "10",
+  "parking": "Бесплатная общественная парковка вокруг ЖК.",
   "photoLink": "https://drive.google.com/file/d/1V6xSAidJNjJnzcj7eeE-RN0JODbTYRnj/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "2",
+  "guests": "2",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "hairdryer": true,
+   "elevator": true,
+   "shower": true,
+   "steamer": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: студия, 25 м², 2 гостя, кровать 160×200 (Квартирка и Циан), 10 минут пешком до метро по объявлениям. Совмещённый санузел с душевой кабиной, подтверждено фото MOD_5524_resized.jpg в архиве 55. Eliza. Капсульная Nespresso, питьевой фильтр, панорамный балкон. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i55"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/eliza"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — в санузле над унитазом; свет — общий холл на этаже."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сентябрь 2025, актуальность уточнять)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Не предусмотрено"
    },
    {
     "label": "Собственник",
@@ -8568,6 +8585,67 @@
    }
   ],
   "order": 55,
+  "apt": "547",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/eliza"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25m_818et._4100804884"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://spb.sutochno.ru/1812787"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13857921/merino_home_yeliza_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-eliza/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/336722189/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/458027/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-eliza-212467984-10772610"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/7334473140473731328/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-apartments-on-farforovskaya-7-1"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1915726/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
