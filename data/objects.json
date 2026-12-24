@@ -5160,40 +5160,52 @@
   "parking": "Бесплатная, нужно поискать место поблизости. Чтобы проехать через шлагбаум позвоните Евгению.",
   "photoLink": "https://drive.google.com/file/d/1WIbn4dlMGkHX8PNrwjIhzGlHhgrCGHCv/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "55",
+  "rooms": "2",
+  "beds": "5",
+  "guests": "5",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": false,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "bath": true,
+   "coffee": false,
+   "cctv": false
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Двухкомнатная квартира 55 м², до 5 гостей: двуспальная кровать, раскладной диван и кресло. ЖК «Панорама Парк Сосновка», окна во двор, балкон. Раздельный санузел, проточный водонагреватель, питьевой фильтр (модель уточнить). Залог 5 000 ₽. Сверено 25.12.2026 по Apart Sharing; ссылки по таблице отдела продаж. Ванна подтверждена фото 603.jpg (август 2025).",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i35"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/astrid"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "В туалете люк слева от унитаза, в ванной люк на стене при входе; электричество — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В диване."
    },
    {
     "label": "Собственник",
@@ -5232,6 +5244,71 @@
    }
   ],
   "order": 35,
+  "apt": "472",
+  "launch": "2023-06",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/astrid"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_55m_912et._3173530075"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1551072"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid10655260/astrid_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-astrid/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/289068205/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-387104.html"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/5446433248813304832/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-manchester-street-3-building-2"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-9370562"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1725144/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/sankt_peterburg/vyborgskij_rajon/merino_home_na_manchesterskoj_apartamenty/#!/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
