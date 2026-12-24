@@ -2619,32 +2619,45 @@
   "nav": "https://yandex.ru/maps/-/CPtbYB~B",
   "metroLine": "Оранжевый",
   "metro": "Большевиков",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "27",
+  "parking": "Бесплатная общественная парковка вокруг ЖК (каталог Apart Sharing).",
   "photoLink": "https://drive.google.com/file/d/1r2jLkbrFgbWTCk4ToF5ESeFhqTLlGD4u/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "48.1",
+  "rooms": "2",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": false,
+   "boiler": false,
+   "dishwasher": false,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "bath": true,
+   "coffee": true,
+   "cctv": false
+  },
+  "provider": "Нева-Линк",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "ЖК «Пульс Премьер», евро-трёхкомнатная квартира: две отдельные спальни с двуспальными кроватями, большая кухня, рабочие места; 4 гостя. Раздельный санузел, ванна со стеклянной шторкой (фото 505.jpg, папка 20. Nest). Два кондиционера Ballu, 2 Smart TV, духовой шкаф с СВЧ, кофемашина. Панорамный вид с 21 этажа. До метро Проспект Большевиков 27 минут пешком по каталогу; залог 5 000 ₽. Сверено 24.12.2026. Ссылки площадок по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i20"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/Nest"
    },
    {
     "label": "Счетчики",
@@ -2695,6 +2708,71 @@
    }
   ],
   "order": 20,
+  "apt": "216",
+  "launch": "",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/Nest"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_48_m_2_krovati_7204153172"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1994197"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13317639/merino_home_nest_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-nest-dve-razdelnye-komnaty-i-prostornaia-kukhnia/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/315241587/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/457239/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-nest-212467984-13068721"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/3281913213884347904/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-far-east-avenue"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2026956/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/hotels/rossiya/sankt-peterburg/merino_home_nest___merino_houm_nest_apartamenty/#!/?tab=descriptions"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
