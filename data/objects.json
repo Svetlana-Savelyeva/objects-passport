@@ -1992,23 +1992,35 @@
   "photoLink": "https://drive.google.com/file/d/1aB_6xCZLMkBAQzI7jU9-67L7eqhW0jU-/view?usp=drive_link",
   "extraLink": "",
   "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": false,
+   "tv": true,
+   "iron": true,
+   "shower": true,
+   "coffee": true,
+   "cctv": false
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Апарт-отель Yard, панорамная студия рядом с Невским проспектом. Кровать 160×200 и раскладное кресло на одного. Совмещённый санузел с душем. Smart TV и проектор. Залог 5 000 ₽. По каталогу парковка платная, 300 ₽/час справа от входа (тариф перед поездкой уточнять); внутренний двор доступен летом, уточнить на ресепшене. Сверено 24.12.2026.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i15"
    },
    {
     "label": "Страница на сайте",
@@ -2024,7 +2036,7 @@
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В шкафу (каталог Apart Sharing)."
    },
    {
     "label": "Собственник",
@@ -2063,6 +2075,25 @@
    }
   ],
   "order": 15,
+  "apt": "4050",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {},
+  "tasks": [],
+  "sleep": {
+   "bed160": 1,
+   "chair": 1
+  },
   "secretFilled": [
    "access"
   ],
