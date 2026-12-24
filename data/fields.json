@@ -94,112 +94,112 @@
       "name": "Авито",
       "mono": "А",
       "tone": "g",
-      "logo": "icons/platform-avito.svg"
+      "logo": "icons/platform-avito.svg?v=2"
     },
     {
       "key": "sutochno",
       "name": "Суточно.ру",
       "mono": "С",
       "tone": "o",
-      "logo": "icons/platform-sutochno.svg"
+      "logo": "icons/platform-sutochno.svg?v=2"
     },
     {
       "key": "ostrovok",
       "name": "Островок",
       "mono": "О",
       "tone": "b",
-      "logo": "icons/platform-ostrovok.svg"
+      "logo": "icons/platform-ostrovok.svg?v=2"
     },
     {
       "key": "yandex",
       "name": "Яндекс Путешествия",
       "mono": "Я",
       "tone": "o",
-      "logo": "icons/platform-yandex.svg"
+      "logo": "icons/platform-yandex.svg?v=2"
     },
     {
       "key": "tbank",
       "name": "Т-Путешествия",
       "mono": "Т",
       "tone": "t",
-      "logo": "icons/platform-tbank.svg"
+      "logo": "icons/platform-tbank.svg?v=2"
     },
     {
       "key": "cian",
       "name": "Циан",
       "mono": "Ц",
       "tone": "b",
-      "logo": "icons/platform-cian.svg"
+      "logo": "icons/platform-cian.svg?v=2"
     },
     {
       "key": "h101",
       "name": "101Hotels",
       "mono": "101",
       "tone": "t",
-      "logo": "icons/platform-h101.svg"
+      "logo": "icons/platform-h101.svg?v=2"
     },
     {
       "key": "otello",
       "name": "Отелло",
       "mono": "От",
       "tone": "g",
-      "logo": "icons/platform-otello.svg"
+      "logo": "icons/platform-otello.svg?v=2"
     },
     {
       "key": "kvartirka",
       "name": "Квартирка",
       "mono": "Кв",
       "tone": "b",
-      "logo": "icons/platform-kvartirka.svg"
+      "logo": "icons/platform-kvartirka.svg?v=2"
     },
     {
       "key": "vk",
       "name": "ВКонтакте",
       "mono": "ВК",
       "tone": "b",
-      "logo": "icons/platform-vk.svg"
+      "logo": "icons/platform-vk.svg?v=2"
     },
     {
       "key": "yandex-realty",
       "name": "Яндекс Недвижимость",
       "mono": "ЯН",
       "tone": "o",
-      "logo": "icons/platform-yandex-realty.svg"
+      "logo": "icons/platform-yandex-realty.svg?v=2"
     },
     {
       "key": "bronevik",
       "name": "Bronevik",
       "mono": "Br",
       "tone": "o",
-      "logo": "icons/platform-bronevik.svg"
+      "logo": "icons/platform-bronevik.svg?v=2"
     },
     {
       "key": "onetwotrip",
       "name": "OneTwoTrip",
       "mono": "OTT",
       "tone": "t",
-      "logo": "icons/platform-onetwotrip.svg"
+      "logo": "icons/platform-onetwotrip.svg?v=2"
     },
     {
       "key": "tvil",
       "name": "ТВИЛ",
       "mono": "ТВ",
       "tone": "o",
-      "logo": "icons/platform-tvil.svg"
+      "logo": "icons/platform-tvil.svg?v=2"
     },
     {
       "key": "alean",
       "name": "Алеан",
       "mono": "Ал",
       "tone": "b",
-      "logo": "icons/platform-alean.svg"
+      "logo": "icons/platform-alean.svg?v=2"
     },
     {
       "key": "arendago",
       "name": "ArendaGo",
       "mono": "AG",
       "tone": "g",
-      "logo": "icons/platform-arendago.svg"
+      "logo": "icons/platform-arendago.svg?v=2"
     }
   ]
 }
