@@ -2968,20 +2968,32 @@
   "parking": "Бесплатная, нужно поискать место поблизости. Заезд под шлагбаум через пультик. Пульт только в квартире",
   "photoLink": "https://drive.google.com/file/d/1k0wF2G5iCj0JEMxQAbDEEoM51vVcFENV/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "26",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "dishwasher": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "shower": true,
+   "kettle": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing почти пуст: указано 3 гостя. По объявлению Merino Home на Циан 334911897 и фотоархиву 22 шафран: студия 26 м², кровать 160×200, небольшой раскладной диван на одного взрослого, панорамный балкон, совмещённый санузел с душевой (фото 20230703DSC04192.jpg). Кухня с ПММ, СВЧ, духовым шкафом; стиральная машина, утюг, Smart TV, Wi-Fi. До Дыбенко около 25 минут пешком по объявлению. Этажность в объявлениях различается: 15/16; заезд/выезд, этажность, УК, провайдер и прочее уточнить. Сверено 24.12.2026.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -3040,6 +3052,42 @@
    }
   ],
   "order": 22,
+  "apt": "632",
+  "launch": "",
+  "checkIn": "",
+  "checkOut": "",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "sutochno": {
+    "on": true,
+    "url": "https://spb.sutochno.ru/2401215"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/334911897/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/490850/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.ru/market/product/merino-home-shafran-212467984-17401632"
+   }
+  },
+  "tasks": [],
+  "sleep": {
+   "bed160": 1,
+   "sofasm": 1
+  },
   "secretFilled": [
    "access"
   ],
