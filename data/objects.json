@@ -4989,39 +4989,51 @@
   "metroLine": "Зеленый",
   "metro": "Ломоносовская",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Гостевые места рядом с ЖК или платная парковка неподалёку.",
   "photoLink": "https://drive.google.com/file/d/1Bfrp82W2beeRiCvFHkJJ7Bdz9B8bwJCL/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": false,
+   "tv": true,
+   "shower": true,
+   "steamer": true,
+   "coffee": true,
+   "cctv": true
+  },
+  "provider": "SkyNet",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Студия 25 м², до 3 гостей: двуспальная кровать и раскладное кресло. ЖК «Стрижи в Невском», закрытый двор, детская площадка; окна на юго-запад, панорамный балкон. Встроенный фильтр питьевой воды, водонагреватель, отпариватель. Залог 5 000 ₽. Сверено 25.12.2026 по Apart Sharing; ссылки по таблице отдела продаж. Душевая подтверждена фото IMG_1038-HDR-Edit.jpg.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i34"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/violet"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода: в ванной, электричество в общем коридоре."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
@@ -5064,6 +5076,67 @@
    }
   ],
   "order": 34,
+  "apt": "237",
+  "launch": "2023-07",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/violet"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25m_1414et._3204790825"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1554930"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid10655255/merino_home_violet_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-violet/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/289253698/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-387064.html"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/6936442029897867264/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-prospekt-zheleznodorozhny-14-building-3"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1725130/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/sankt_peterburg/nevskij_rajon/merino_home_zheleznodorozhnyj_pr_143_apartamenty/#!/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
