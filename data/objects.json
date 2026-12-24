@@ -8320,44 +8320,60 @@
   "nav": "https://yandex.ru/maps/-/CPtbyCOi",
   "metroLine": "Зеленый",
   "metro": "Ломоносовская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "10",
+  "parking": "Общественные парковочные места рядом с комплексом.",
   "photoLink": "https://drive.google.com/file/d/1RNOduJqM5JmiAiQn-gk217ccYAFwysdN/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "31",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": false,
+   "microwave": true,
+   "tv": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": true,
+   "steamer": true,
+   "coffee": false,
+   "kettle": true,
+   "cmxzzwr4p": true
+  },
+  "provider": "Ростелеком",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 31 м², евро-2, 4 гостя, заезд с 13:00 (Квартирка указывает 15:00, актуальность уточнить), выезд до 12:00. Кровать 140 см и раскладной диван, ванна, 10 мин пешком до метро по официальному сайту. Неутеплённый панорамный балкон, встроенный фильтр. Наличие камеры уточнить: в разделе каталога указан электронный замок/автовахтер. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i54"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/AMELIE"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — над стиральной машиной; свет — общий холл на этаже."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (сентябрь 2025, актуальность уточнять)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В раскладном диване, в скубах перед ТВ"
    },
    {
     "label": "Собственник",
@@ -8396,6 +8412,67 @@
    }
   ],
   "order": 54,
+  "apt": "979",
+  "launch": "",
+  "checkIn": "13:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/AMELIE"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_30_m_1417_et._4324542415"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1960715"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13161439/merino_home_amelie_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/dizainerskii-remont-kvartira-dlia-4-chelovek-riadom-metro/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/315641860"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/457972/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-amelie-212467984-10847764"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/8008888589575358464/"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://onetwotrip.com/ru/hotels/hotel/-12187010"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2156276/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
