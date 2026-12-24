@@ -6405,44 +6405,58 @@
   "nav": "https://yandex.ru/maps/-/CPtbm2oo",
   "metroLine": "Синий",
   "metro": "Электросила",
-  "metroWalk": "",
+  "metroWalk": "15",
   "parking": "Бесплатная, нужно поискать место поблизости. Чтобы проехать через шлагбаум позвоните Евгению.",
   "photoLink": "https://drive.google.com/file/d/1H2szNPCH6DUpEyRHHc4u5E0VLLVMH77i/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "37",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": false,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "shower": true,
+   "coffee": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Евро-2, 37 м², до 4 гостей: кровать 160×200 и раскладной диван. Окна восток и юг, французские балконы и застеклённый неутеплённый балкон, питьевой фильтр с краником, капсульная кофемашина Nespresso. Залог 5000 ₽. Каталог Apart Sharing, 25.12.2026; душ, фен, Wi-Fi и 15 мин до Электросилы подтверждены официальной страницей merinohome.ru/lilu. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i42"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/lilu"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "В прихожей справа внизу."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (сведения на сентябрь 2025, актуальность уточнять)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "2 кофра в шкафу комнаты."
    },
    {
     "label": "Собственник",
@@ -6481,6 +6495,71 @@
    }
   ],
   "order": 42,
+  "apt": "138",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/lilu"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_37m_811et._3685068683"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1673981"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid11194576/merino_home_lilu_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-lilu/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/296736207/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-411178.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?w=product-212467984_9989129%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.ya.ru/offer/3208209749685738496/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-reshetnikov-street"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1822703/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/sankt_peterburg/frunzenskij_rajon/merino_home_lilu_apartamenty/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
