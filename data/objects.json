@@ -1751,20 +1751,30 @@
   "parking": "Бесплатная, нужно поискать место поблизости",
   "photoLink": "https://drive.google.com/file/d/18i1sf0iVeeHGYyeG7hW3TIV1_tu2JqvR/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "35",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
-  "view": "",
-  "amenities": {},
+  "view": "Во двор, не на детскую площадку",
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "steamer": true,
+   "coffee": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Двуспальная кровать и раскладной диван (4 гостя). Балкон не утеплён. Совмещённый санузел. Гардеробной нет. Кофемашина рожковая. Есть питьевой фильтр и детская площадка во дворе. Удалённое заселение. Залог 5 000 ₽. Объект запущен 23.12.2024.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -1772,19 +1782,19 @@
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/aurora"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Водяные счётчики — в ванной и на кухне. Электросчётчики — в общем коридоре."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (по состоянию на сентябрь 2025 г.)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В диване, в скубах."
    },
    {
     "label": "Собственник",
@@ -1823,6 +1833,22 @@
    }
   ],
   "order": 14,
+  "apt": "",
+  "launch": "2024-12",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "Интернет есть; провайдер в каталоге не указан.",
+  "ukName": "ООО ТВС",
+  "ukPhone": "+7 992 192 02 53",
+  "ukDispatch": "8 (812) 240-28-28",
+  "ukEmail": "info@uk-tws.ru",
+  "ukApp": "",
+  "ukOffice": "СПб, пр. Ветеранов, д. 200, вход со двора",
+  "ukNotes": "Работа: Пн–Пт 9:00–18:00; обед 13:00–14:00. Приём граждан: Вт 10:00–15:00, Чт 16:00–20:00.",
+  "listings": {},
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
