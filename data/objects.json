@@ -6857,44 +6857,56 @@
   "nav": "https://yandex.ru/maps/-/CPtbqO8X",
   "metroLine": "Синий",
   "metro": "Московская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "5",
+  "parking": "Гостевые парковочные места рядом с домом.",
   "photoLink": "https://drive.google.com/file/d/1yh4mLqdqv0ZgfFpG7Cic_w_y15SNFm79/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "74",
+  "rooms": "2",
+  "beds": "6",
+  "guests": "6",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "shower": true,
+   "coffee": true,
+   "cctv": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Евро-3, 74 м², до 6 гостей: двуспальная кровать и два раскладных дивана. Окна на юг и север, 2 балкона. Совмещённый санузел, душевая (указана в описании счётчиков). ПММ Bosch, духовка Gorenje, Nespresso, 2 ТВ. Залог 10000 ₽. Каталог Apart Sharing, 25.12.2026; 5 мин до Московской по каталогу. Ссылки по таблице отдела продаж; исключена ссылка Алеан с адресом другого объекта.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i45"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/GEOMETRICA"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Показания снимает собственник. Вода — под плиткой в душевой, электричество — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет: собственник против (по каталогу на 25.12.2026)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В гардеробной."
    },
    {
     "label": "Собственник",
@@ -6933,6 +6945,71 @@
    }
   ],
   "order": 45,
+  "apt": "193",
+  "launch": "",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "Собственник",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/GEOMETRICA"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_74m_38et._3908899006"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1733606"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid11281781/merino_home_geometrica_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-geometrica"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/300427332/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/457457/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?screen=group&w=product-212467984_9989155%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/8407403915836648192/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-geometrica-apartments-merino-home-geometrica"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-9375204"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1911278/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
