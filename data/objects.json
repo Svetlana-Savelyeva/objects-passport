@@ -2758,7 +2758,7 @@
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/rose"
    },
    {
     "label": "Счетчики",
@@ -2822,7 +2822,44 @@
   "ukApp": "",
   "ukOffice": "",
   "ukNotes": "",
-  "listings": {},
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/rose"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_35m_1024et._3076894724"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1508703"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-dusty-rose/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/287149124/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-386120.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?section=album_2&w=product-212467984_8902649%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.ya.ru/offer/3554239584444913920/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1692614/"
+   }
+  },
   "tasks": [],
   "sleep": {},
   "secretFilled": [
