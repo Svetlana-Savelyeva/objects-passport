@@ -14662,50 +14662,66 @@
   "city": "Москва",
   "district": "Москва",
   "districtColor": "#c9971c",
-  "entrance": "",
-  "floor": "",
+  "entrance": "8",
+  "floor": "15",
   "coords": "",
   "nav": "",
   "metroLine": "",
-  "metro": "",
-  "metroWalk": "",
-  "parking": "",
+  "metro": "Спартак",
+  "metroWalk": "15",
+  "parking": "Бесплатная общественная вокруг ЖК",
   "photoLink": "",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "45",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "bath": false,
+   "shower": true,
+   "kettle": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 45 м², 4 гостя, кровать 160×200 и раскладной диван (ширина не подтверждена), 15:00/12:00, залог 5000. Душ, лоджия, ПММ, кондиционер, духовка, стиральная машина, бойлер, 2 Smart TV, утюг, видеозвонок. СВЧ, фен, чайник, Wi-Fi по сайту/Квартирке. Кофемашина в AШ нет, на обоих публичных сайтах есть — уточнить. До м. Спартак и Тушинская 15 мин по Квартирке. ЖК ALIA, Покровское-Стрешнево. ТВИЛ из таблицы ведёт в Санкт-Петербург, не добавлен.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/im01"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/nebo"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Все в коридоре"
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (по каталогу)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В гардеробной"
    },
    {
     "label": "Собственник",
@@ -14744,6 +14760,67 @@
    }
   ],
   "order": 1001,
+  "apt": "738",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/nebo"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_45_m_2_krovati_4708600864"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2021924"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/moscow/mid13317738/merino_home_nebo_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/moscow/merino-home-nebo-peshkom-ot-m-cpaptak-i-m-tushinskaia/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/315642461"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/459050/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-nebo-212467984-13150363"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/61337989132143360/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/moscow/merino-home-on-heavenly-boulevard"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12187075"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [],
   "enc": ""
  },
