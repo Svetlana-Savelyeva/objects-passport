@@ -2414,7 +2414,7 @@
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/summer"
    },
    {
     "label": "Счетчики",
@@ -2466,7 +2466,7 @@
   ],
   "order": 17,
   "apt": "1603",
-  "launch": "",
+  "launch": "2022-04",
   "checkIn": "15:00",
   "checkOut": "12:00",
   "payer": "",
@@ -2478,7 +2478,52 @@
   "ukApp": "",
   "ukOffice": "",
   "ukNotes": "",
-  "listings": {},
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/summer"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25m_1317et._2373633674"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1048571"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid10007513/merino_home_summer_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/17-summer/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/273065298/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-336571.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?section=album_1&w=product-212467984_7254532%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.ya.ru/offer/3250760272157381120/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1430807/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/06c06a65-ba51-4791-8658-356ab888a3e0"
+   }
+  },
   "tasks": [],
   "sleep": {},
   "secretFilled": [
