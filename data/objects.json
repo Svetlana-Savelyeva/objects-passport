@@ -762,7 +762,7 @@
   "parking": "Бесплатная, нужно поискать место поблизости",
   "photoLink": "https://drive.google.com/file/d/1IfJe_dJcJzMvccB5ah5Oy45NCgUCOeyf/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
+  "area": "35",
   "rooms": "1",
   "beds": "4",
   "guests": "4",
@@ -771,7 +771,9 @@
   "view": "Вид из окна на парк",
   "amenities": {
    "balcony": true,
+   "boiler": false,
    "dishwasher": true,
+   "ac": false,
    "washer": true,
    "oven": true,
    "microwave": true,
@@ -780,9 +782,11 @@
    "hairdryer": true,
    "elevator": true,
    "bath": true,
+   "coffee": false,
    "kettle": true,
    "blackout": true,
    "vacuum": true,
+   "cctv": true,
    "cmvlirc9b": true,
    "cmvnvuo4b": true
   },
@@ -791,7 +795,7 @@
   "providerPhone": "",
   "wifiName": "Neva",
   "nearby": "Рядом с ЖК расположен крупный торговый центр с кинотеатром и фудкортом. С торца дома большой продуктовый магазин, в самом доме К&Б, а в пекарне рядом божественные булочки со сливочным кремом. Станция метро Проспект Славы на границе жилого комплекса. До Невского проспекта и Дворцовой площади 20 мин на метро без пересадок. Автобусных и трамвайных остановок в изобилии. Поблизости удобные транспортные развязки, ведущие на КАД. До аэропорта на такси ехать 15 минут.",
-  "notes": "Квартира находится в живописном спальном районе на юге Санкт-Петербурга. Жилой комплекс окружен с двух сторон парками с озерами. Детских площадок только внутри ЖК больше десятка. Безопасно гулять даже ночью.",
+  "notes": "Квартира находится в живописном спальном районе на юге Санкт-Петербурга. Жилой комплекс окружен с двух сторон парками с озерами. Детских площадок только внутри ЖК больше десятка. Безопасно гулять даже ночью.\nСверка Apart Sharing, 25.12.2026: 35 м², окна на восток, кровать 160×200 и диван; ванна, неутеплённый балкон, камера, вентилятор вместо кондиционера; кувшин-фильтр. Залог 5000. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -803,11 +807,11 @@
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Электричество — в общем коридоре."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (по каталогу Apart Sharing на 25.12.2026)."
    },
    {
     "label": "Дополнительное белье",
@@ -851,7 +855,7 @@
   ],
   "order": 5,
   "apt": "76",
-  "launch": "",
+  "launch": "2021-08",
   "checkIn": "15:00",
   "checkOut": "12:00",
   "payer": "",
@@ -871,6 +875,54 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_35_m_2_krovati_2405283313?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiI1d0ZXb0ZUVnpJR0hab3ZmIjt9N9v-JD8AAAA&guestsDetailed=%7B%22version%22%3A1%2C%22totalCount%22%3A2%2C%22adultsCount%22%3A2%2C%22children%22%3A%5B%5D%7D"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/892873"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid9995381/merino_home_sofia/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-sofia-411033393/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/269525288/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-322037.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?section=album_2&w=product-212467984_7135534%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.ya.ru/offer/6581738060403426048/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-yuzhnoye-highway"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-7349435"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1213232/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/rossiya/sankt_peterburg/frunzenskij_rajon/merino_home_sofia_apartamenty/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/22f33d5e-c948-43ce-8016-aaf6f9d9e2ee"
    }
   },
   "tasks": [],
