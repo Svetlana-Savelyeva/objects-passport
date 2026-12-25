@@ -13318,27 +13318,38 @@
   "metroLine": "Зеленый",
   "metro": "Приморская",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Бесплатная общественная вокруг ЖК",
   "photoLink": "https://drive.google.com/file/d/1vjC_ofX4rV0krJRhoY-MrcsB4vQCMOkB/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "40",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "bath": true,
+   "shower": false,
+   "coffee": false,
+   "cctv": false
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: евро-2, 4 гостя, кровать и диван (ширина не указана). Ванна, ПММ, духовка, стиральная машина, балкон. Нет кондиционера, бойлера, кофемашины и камеры. До метро автобусом около 20 минут, пеший маршрут не указан. В настройках AШ залог 0 — уточнить. Ссылки по таблице отдела продаж; вместо сайта указана инструкция по заезду.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i83"
    },
    {
     "label": "Страница на сайте",
@@ -13393,6 +13404,59 @@
    }
   ],
   "order": 83,
+  "apt": "399",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_40_m_2_krovati_8100247058"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2323824"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13919171/merino_home_laguna_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-laguna-uiutnaia-1k-kvartira-u-vody-na-naberezhnoi-miklukho-maklaia/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/330749126/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/484051/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-quotlagunaquot-212467984-15851631"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/6856562138375599616/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2141227/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
