@@ -1704,7 +1704,12 @@
   "floorsTotal": "5",
   "view": "",
   "amenities": {
+   "balcony": false,
+   "boiler": true,
+   "dishwasher": false,
    "ac": true,
+   "washer": false,
+   "oven": false,
    "microwave": true,
    "tv": true,
    "hairdryer": true,
@@ -1716,6 +1721,7 @@
    "kettle": true,
    "blackout": true,
    "vacuum": true,
+   "cctv": false,
    "cmvlirc9b": true,
    "cmvlirs5z": true,
    "cmvnvuo4b": true,
@@ -1727,7 +1733,7 @@
   "providerPhone": "",
   "wifiName": "ACQUALINA",
   "nearby": "В 5 минутах ходьбы расположился старейший и красивейший Витебский жд вокзал (отсюда за 30 минут можете доехать до Царского села и огромного Павловского парка). До улицы Рубинштейна — мекки ресторанной жизни города можно дойти неспешным шагом за 15 минут.",
-  "notes": "",
+  "notes": "Сверка Apart Sharing, 25.12.2026: 23 м² в AШ, 24 м² в паспорте/Авито. 2 гостя и двуспальная кровать 180×200, в паспорте указано 1 спальное место; при необходимости кровать раздвигается. Душ, встроенный кондиционер и проточник от УК, Dolce Gusto, нет стиральной машины. Залог 5000. Ссылки по таблице; дублирующие Яндекс Недвижимость и ArendaGo от Матисса не добавлены.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -1743,11 +1749,11 @@
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Скорее нет: нет стиральной машины (по каталогу)."
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Не предусмотрено, дополнительное одеяло в выдвижном ящике."
    },
    {
     "label": "Собственник",
@@ -1787,7 +1793,7 @@
   ],
   "order": 10,
   "apt": "219",
-  "launch": "",
+  "launch": "2022-03",
   "checkIn": "15:00",
   "checkOut": "12:00",
   "payer": "",
@@ -1807,6 +1813,42 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_24_m_1_krovat_2341021493?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiI1QmdpZldSdmswaTF2eHlOIjt9Qc11kz8AAAA&guestsDetailed=%7B%22version%22%3A1%2C%22totalCount%22%3A2%2C%22adultsCount%22%3A2%2C%22children%22%3A%5B%5D%7D&checkIn=2027-02-01&checkOut=2027-02-28"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/997661"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid10001683/merino_home_golg_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-gold-411033397/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/271813826/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-331612.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?section=album_1&w=product-212467984_7254033%2Fquery"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-the-driveway-lane"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1359137/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/rossiya/sankt_peterburg/admiraltejskij_rajon/merino_home_gold_apartamenty/"
    }
   },
   "tasks": [],
