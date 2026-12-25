@@ -11099,44 +11099,58 @@
   "nav": "https://yandex.ru/maps/-/CPtbBLk6",
   "metroLine": "Зеленый",
   "metro": "Приморская",
-  "metroWalk": "",
+  "metroWalk": "17",
   "parking": "Платная. Но можно проехать под шлагбаум позвонив по номеру, который там указан. Сказать, что на разгрузку",
   "photoLink": "https://drive.google.com/file/d/1GdyNdF-cLg6MVeZ88vpzy-g_UgIuTonT/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "hairdryer": true,
+   "shower": true,
+   "steamer": true,
+   "coffee": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 25 м², студия, 3 гостя, кровать 160×200 и раскладное кресло, залог 5000 ₽. Адрес: Уральская 23 стр. 1 по каталогу/паспорту; на странице сайта 25, требуется исправить/уточнить. Душевая от застройщика, бойлер, стиральная машина с сушкой, рожковая кофемашина, питьевой фильтр, большой балкон. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i70"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/luna"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — над унитазом; свет — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сентябрь 2025, актуальность уточнять)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "На балконе в шкафу"
    },
    {
     "label": "Собственник",
@@ -11175,6 +11189,75 @@
    }
   ],
   "order": 70,
+  "apt": "367",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/luna"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25_m_2_krovati_7492967149"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2124861"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13387614/studiya_25_m2_flat_2/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-luna/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/319917993/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/460348/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-luna-212467984-13087486"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4824258632456035840/"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12184815"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2047373/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/hotels/rossiya/sankt-peterburg/merino_home_luna___merino_houm_luna_apartamenty/"
+   },
+   "zhilibyli": {
+    "on": true,
+    "url": "https://zhilibyli.ru/rossiya/leningradskaya-oblast/sankt-peterburg/apartamentykvartiry/apartamenty-merino-home-luna"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
