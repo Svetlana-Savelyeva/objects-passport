@@ -211,7 +211,9 @@
   "view": "На тихую улицу",
   "amenities": {
    "loggia": true,
+   "boiler": false,
    "dishwasher": true,
+   "ac": false,
    "washer": true,
    "oven": true,
    "microwave": true,
@@ -223,6 +225,7 @@
    "steamer": true,
    "kettle": true,
    "vacuum": true,
+   "cctv": false,
    "cmvlirc9b": true,
    "cmvlirs5z": true
   },
@@ -231,7 +234,7 @@
   "providerPhone": "",
   "wifiName": "TP-Link_DFDB",
   "nearby": "- Парк Сосновка\n\n- Орловский карьер и Казачий хутор Приморский\n\n- ФГБУ “НМИЦ им. В.А. Алмазова\n\n- Санкт-Петербургская клиническая больница Российской Академии Наук\n\n- Физкультурно-оздоровительный комплекс Газпром",
-  "notes": "",
+  "notes": "Сверка Apart Sharing, 25.12.2026: евро-2, кровать и раскладной диван, выход на балкон из обеих комнат, санузел раздельный с ванной, кувшин-фильтр. Кофемашина в каталоге условно: могла быть убрана, уточнить. Залог в AШ 0. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -239,7 +242,7 @@
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/vangog"
    },
    {
     "label": "Счетчики",
@@ -315,6 +318,38 @@
    "avito": {
     "on": true,
     "url": "avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_41_m_2_krovati_7908872228?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJuN3gxTjE0b1BXd3MzbGxoIjt9ahDQuD8AAAA"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2260758"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/327673035"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/482359/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-quotvan-gogquot-212467984-15496801"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/1971203620178857984/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=896876"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2130909/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/1cc1cf9f-a803-4165-a5a4-80b830ce7f4f"
    }
   },
   "tasks": [],
