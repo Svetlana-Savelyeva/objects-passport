@@ -12296,36 +12296,52 @@
   "nav": "https://yandex.ru/maps/-/CPtbJ49M",
   "metroLine": "Оранжевый",
   "metro": "Большевиков",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "25",
+  "parking": "Бесплатная общественная парковка на территории ЖК.",
   "photoLink": "https://drive.google.com/file/d/1UjId3wZAPLmr3lxzfS6dhfEaFnfE9zP6/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "36",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": true,
+   "steamer": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 36 м² по объявлению Авито, евро-2, 4 гостя, залог 5000 ₽. В каталоге два дивана, в Квартирке кровать 160×200 и диван 160×200, состав уточнить. Ванна, бойлер, встроенный фильтр, кондиционер, ПММ, духовка, кофемашина, стиральная машина, отпариватель, балкон. СВЧ, чайник, ТВ, Wi-Fi и фен по Квартирке; лифт по Островку. Ссылки по таблице отдела продаж, Островок подтверждён отдельно.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i77"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/frida"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — белый люк в санузле и на кухне; свет — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
@@ -12372,6 +12388,67 @@
    }
   ],
   "order": 77,
+  "apt": "676",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/frida"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_36_m_2_krovati_7812701645"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2211994"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13671678/merino_home_frida_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-frida/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/325018346/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/484849/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-frida-212467984-14477226"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4390902222553195264/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=867526"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2081768/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
