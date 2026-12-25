@@ -11787,32 +11787,48 @@
   "nav": "https://yandex.ru/maps/-/CPtbFRnS",
   "metroLine": "Фиолетовый",
   "metro": "Звенигородская",
-  "metroWalk": "",
+  "metroWalk": "8",
   "parking": "Платная",
   "photoLink": "https://drive.google.com/file/d/1XfxZhrHNLibeaQ8QoIwAlyc67JLIozW4/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
+  "area": "20",
+  "rooms": "Студия",
   "beds": "",
-  "guests": "",
+  "guests": "2",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "boiler": true,
+   "dishwasher": false,
+   "ac": false,
+   "washer": true,
+   "oven": false,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "shower": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: двухуровневая студия, матрас 160×200 на втором ярусе и диван 140×190. Площадь 20 м² + 4 м² второго яруса (Квартирка). Вместимость в AШ 2, объявление Квартирки допускает 3; количество спальных мест уточнить. В AШ залог 0, объявление 5000 ₽ — проверить. Душ, бойлер, СВЧ, кофемашина, встроенный фильтр, стиральная машина, Smart TV; фен, утюг, чайник, Wi-Fi по объявлению. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i74"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/Kiss"
    },
    {
     "label": "Счетчики",
@@ -11863,6 +11879,67 @@
    }
   ],
   "order": 74,
+  "apt": "2",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/Kiss"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_20_m_2_krovati_8004333858"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2282258"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13865035/merino_home_potseluj_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-potselui-pritiagivaiushchaia-studiia-v-tsentre-peterburga/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://cian.ru/rent/flat/328919860/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/480592/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-potseluy-212467984-15166104"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/7439364970370138880/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=882999"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2156278/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
