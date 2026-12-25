@@ -1322,14 +1322,18 @@
   "view": "На тихую улицу",
   "amenities": {
    "balcony": true,
+   "boiler": false,
    "dishwasher": true,
+   "ac": false,
    "washer": true,
    "tv": true,
    "iron": true,
    "hairdryer": true,
    "bath": true,
+   "coffee": false,
    "kettle": true,
    "blackout": true,
+   "cctv": false,
    "cmvliqqrp": true,
    "cmvlirs5z": true,
    "cmvnvuo4b": true,
@@ -1341,7 +1345,7 @@
   "providerPhone": "",
   "wifiName": "MerinoHome",
   "nearby": "В шаговой доступности есть все. Огромные торговые центры, парк, метро, набережная Невы и даже Ледовая арена.",
-  "notes": "",
+  "notes": "Сверка Apart Sharing, 25.12.2026: 35 м² в AШ, 41 м² в паспорте и Авито — уточнить. Кровать 140×200, диван 120×200 предположительно (ширину уточнить), 4 гостя; окна ЮЗ, балкон, раздельный санузел с ванной, встроенный фильтр. Залог 5000. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -1353,11 +1357,11 @@
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — санузел; электричество и отопление — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "По каталогу рассматривался долгосрочный найм при подходящей возможности; актуальность уточнить."
    },
    {
     "label": "Дополнительное белье",
@@ -1401,7 +1405,7 @@
   ],
   "order": 8,
   "apt": "1685",
-  "launch": "",
+  "launch": "2022-03",
   "checkIn": "15:00",
   "checkOut": "12:00",
   "payer": "",
@@ -1421,6 +1425,54 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_41_m_2_krovati_2309114892?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiI3UHFLS3NvQjRBVTFGUU1TIjt9ESPvXz8AAAA&guestsDetailed=%7B%22version%22%3A1%2C%22totalCount%22%3A2%2C%22adultsCount%22%3A2%2C%22children%22%3A%5B%5D%7D&checkIn=2027-02-01&checkOut=2027-02-28"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/996785"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid9996055/merino_home_yellow/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-yellow-411033396/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/270727541/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-322065.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?section=album_2&w=product-212467984_7135540%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/5372616841162926336/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-belysheva-street"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-9368247"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1267793/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/rossiya/sankt_peterburg/nevskij_rajon/merino_home_yellow_apartamenty/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/c0c68dd6-afde-45a2-a987-d1c4821b60c9"
    }
   },
   "tasks": [],
