@@ -13819,28 +13819,46 @@
   "nav": "https://yandex.com/maps/-/CTThiELx",
   "metroLine": "Зеленый",
   "metro": "Елизаровская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "10",
+  "parking": "Бесплатная общественная по периметру ЖК",
   "photoLink": "https://drive.google.com/file/d/18IqAjLiaNXLBY7cd92YNp-RMlxDTkzWU/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "55",
+  "rooms": "2",
+  "beds": "6",
+  "guests": "6",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": false,
+   "shower": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: евро-3, 6 гостей, 55 м² по Avito, кровать 160×200 и 2 дивана 140×200 по Квартирке. Душ, раздельный санузел (в объявлении два санузла), 3 кондиционера, 3 ТВ, ПММ, духовка, кофемашина, стиральная машина, балкон. Нет бойлера и камеры. СВЧ, фен, утюг, чайник, фильтр, лифт, Wi-Fi по Квартирке. До Елизаровской 10 минут пешком. Залог в AШ 10000, в Квартирке 5000 — уточнить. Ссылка Циан в таблице относится к Сиене №31, не добавлена.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i87"
    },
    {
     "label": "Страница на сайте",
@@ -13895,6 +13913,51 @@
    }
   ],
   "order": 87,
+  "apt": "524",
+  "launch": "",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_55_m_3_krovati_8260088107"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2382293"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13986014/merino_home_melissa_flat/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/488904/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.ru/market/product/merino-home-melissa-212467984-16670999"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/6586327455472918272/"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-15282618"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
