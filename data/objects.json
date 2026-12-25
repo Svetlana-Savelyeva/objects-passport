@@ -13476,32 +13476,49 @@
   "nav": "https://yandex.ru/maps/-/CPtbJ2nv",
   "metroLine": "Фиолетовый",
   "metro": "Обводный канал",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "20",
+  "parking": "Бесплатная на территории ЖК, вечером места могут быть заняты",
   "photoLink": "https://drive.google.com/file/d/1WieyjD5MFFlXcMTJWQm0KXCIAFR_CVhH/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "19.7",
+  "rooms": "Студия",
+  "beds": "2",
+  "guests": "2",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": false,
+   "shower": true,
+   "coffee": false,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 19,7 м², студия 2 гостя, кровать 140×200, душ, кондиционер, ПММ, стиральная машина, ТВ. Духовка в AШ «нет», на Квартирке заявлена, требуется уточнение. Нет балкона, бойлера, кофемашины, камеры. СВЧ, фен, утюг, чайник, Wi-Fi и лифт по Квартирке. До Обводного канала 20 мин пешком. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i84"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/loko"
    },
    {
     "label": "Счетчики",
@@ -13552,6 +13569,67 @@
    }
   ],
   "order": 84,
+  "apt": "247",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/loko"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_20_m_1_krovat_8068112854"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2313163"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13903126/merino_home_loko_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-loko-uiutnaia-studiia-v-samom-tsentre-peterburga/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/330274457/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/483184/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-quotlokoquot-212467984-15583300"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4661144640698000640/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=903166"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2134934/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
