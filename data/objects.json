@@ -11619,32 +11619,48 @@
   "parking": "Бесплатная, нужно поискать место поблизости. Либо заехать под шлагбаум. Доступ у Евгения",
   "photoLink": "https://drive.google.com/file/d/1iL6Edd0di1yWHVmt8ZL5ZoOm49sDmB-9/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "hairdryer": true,
+   "shower": true,
+   "steamer": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
+  "provider": "Е-Нева",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 25 м² (сайт), студия, 4 гостя, кровать 140×200 и диван 120×200, залог 5000 ₽. 14 этаж, вид на Дудергофский канал и мост Кадырова, качель на балконе; кондиционера пока нет, планировался к сезону. Душевая кабина, фильтр, рожковая кофеварка KT-7140, микроволновка, чайник, Wi-Fi, фен. Метро Юго-Западная/Ленинский проспект/Автово — пеший маршрут не подтверждён; 10–15 мин по сайту рядом с остановкой не считать пешим. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i73"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/biscotti"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — санузел; свет — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
@@ -11691,10 +11707,10 @@
    }
   ],
   "order": 73,
-  "apt": "",
+  "apt": "227",
   "launch": "",
-  "checkIn": "",
-  "checkOut": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
   "payer": "",
   "netNotes": "",
   "ukName": "",
@@ -11712,6 +11728,42 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25_m_2_krovati_7780270288"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2199218"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13660968/merino_home_biscotti_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-biscotti/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/324225306/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/470047/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-biscotti-212467984-13287855"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/6274971742510281472/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start/?hotel_id=867516"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2077368/"
    }
   },
   "tasks": [],
