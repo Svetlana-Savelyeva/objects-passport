@@ -1763,7 +1763,7 @@
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/alia"
    },
    {
     "label": "Счетчики",
@@ -1815,7 +1815,7 @@
   ],
   "order": 13,
   "apt": "1677",
-  "launch": "",
+  "launch": "2022-04",
   "checkIn": "15:00",
   "checkOut": "12:00",
   "payer": "",
@@ -1827,7 +1827,48 @@
   "ukApp": "",
   "ukOffice": "",
   "ukNotes": "",
-  "listings": {},
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/alia"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_35_m_2_krovati_3941500770"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1036585"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-alia-411033399/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/272200535/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-335116.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?section=album_2&w=product-212467984_7254456%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.ya.ru/offer/1466430572961255936/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1397437/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/279d07af-bfb1-45cb-bac3-842f19c857cc"
+   }
+  },
   "tasks": [],
   "sleep": {},
   "secretFilled": [
