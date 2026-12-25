@@ -9881,35 +9881,48 @@
   "metroLine": "Зеленый",
   "metro": "Елизаровская",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Бесплатная общественная парковка по периметру ЖК.",
   "photoLink": "https://drive.google.com/file/d/1-yGOIX3LqTxlvEE7zmrIAGyycD5b6MgV/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "shower": true,
+   "steamer": true,
+   "coffee": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 25 м², студия, 3 гостя: кровать 160×200 и односпальное раскладное кресло. Совмещённый санузел с душем; встроенный питьевой фильтр. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i63"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/emerald"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — в санузле; свет — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
@@ -9956,10 +9969,10 @@
    }
   ],
   "order": 63,
-  "apt": "",
+  "apt": "252",
   "launch": "",
-  "checkIn": "",
-  "checkOut": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
   "payer": "",
   "netNotes": "",
   "ukName": "",
@@ -9977,6 +9990,38 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25_m_2_krovati_7812039323"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2220978"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13678929/merino_home_emerald_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-emerald/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/325348654/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/484832/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-emerald-212467984-14522225"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/901149960065467904/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2085455/"
    }
   },
   "tasks": [],
