@@ -15225,7 +15225,8 @@
    "blackout": true,
    "vacuum": true,
    "cmvliqqrp": true,
-   "cmvlirs5z": true
+   "cmvlirs5z": true,
+   "cmxzzwr4p": true
   },
   "photos": [
    {
@@ -15321,7 +15322,7 @@
   "ukOffice": "",
   "ukNotes": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing 25.12.2026: 3 гостя, 15/12, залог 5000; остальные поля каталога пока пусты. Циан 337257317 и Суточно.ру 2421383 подтверждают 25 м², кровать 160×200 и кресло 90×200, душ, кондиционер, оборудованную кухню, Wi-Fi, колонку Алиса, балкон. До метро около 10 мин на автомобиле. Ссылки по текущей строке «Лея», не старые объекты №50. На Островке карточка обнаружена в поиске, прямая ссылка пока не найдена.",
   "listings": {
    "site": {
     "on": true,
@@ -15330,6 +15331,26 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25_m_2_krovati_8411017449"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://spb.sutochno.ru/2421383"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/permalink/411223296/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/337257317/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.ru/market/product/merino-home-leya-212467984-17725619"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2179946/"
    }
   },
   "tasks": [],
