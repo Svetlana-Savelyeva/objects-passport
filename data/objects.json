@@ -10934,36 +10934,49 @@
   "nav": "https://yandex.ru/maps/-/CPtbB0n7",
   "metroLine": "Зеленый",
   "metro": "Приморская",
-  "metroWalk": "",
+  "metroWalk": "17",
   "parking": "Платная. Но можно проехать под шлагбаум позвонив по номеру, который там указан. Сказать, что на разгрузку",
   "photoLink": "https://drive.google.com/file/d/1P_IiP93YcU_AQV-xhQXvovNdEVgLhjLR/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": false,
+   "tv": true,
+   "shower": true,
+   "steamer": true,
+   "coffee": false,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
+  "provider": "Ростелеком",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 25 м², студия, 3 гостя, кровать 140 см (сайт) и кресло, залог 5000 ₽. Душ, встроенный фильтр, окна во внутренний двор по сайту. В каталоге сейчас отпариватель; утюг/доска временно находятся в №56, наличие проверять. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i69"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/bubble"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — пластиковый люк сбоку унитаза; свет — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
@@ -11010,6 +11023,63 @@
    }
   ],
   "order": 69,
+  "apt": "512",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/bubble"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25_m_2_krovati_7716178128"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2182676"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13461955/apartamenty_merino_home_bubble_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-bubble/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/323226207/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/467631/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-bubble-212467984-13129108"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/2070300347335008512/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2068747/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
