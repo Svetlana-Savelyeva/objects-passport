@@ -11959,32 +11959,49 @@
   "nav": "https://yandex.com/maps/-/CDqsZGjr",
   "metroLine": "Синий",
   "metro": "Черная речка",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "15",
+  "parking": "Гостевые парковочные места рядом с ЖК.",
   "photoLink": "https://drive.google.com/file/d/1mzEtBH0Molu4QbLH5ZxGeUwIvDkSRCUM/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "66",
+  "rooms": "2",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "shower": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 66 м², 2 спальни и кухня-гостиная (евро-3 по Квартирке), 4 гостя, две кровати 160×200, залог 10000 ₽. Два санузла, душ, проточный нагреватель, встроенный фильтр, ПММ, духовка, кофемашина, стиральная машина; СВЧ, чайник, ТВ, Wi-Fi, фен, утюг, лифт по Квартирке. До Чёрной речки 15, Лесной 20 мин пешком по объявлению. Ссылки по таблице отдела продаж; Островок публичный найден отдельно. Страница на сайте в таблице, не удалось подтвердить загрузку.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i75"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/cranes"
    },
    {
     "label": "Счетчики",
@@ -12035,6 +12052,63 @@
    }
   ],
   "order": 75,
+  "apt": "43",
+  "launch": "",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/cranes"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_66_m_2_krovati_8196095111"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2365907"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13965933/merino_home_zhuravli_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/permalink/411206333"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/332379067/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/487296/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.ru/market/product/merino-home-quotzhuravliquot-212467984-16463765"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4515314300425117184/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2156020/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
