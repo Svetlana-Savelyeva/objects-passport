@@ -403,6 +403,7 @@
    "kettle": true,
    "vacuum": true,
    "videocall": true,
+   "cctv": true,
    "cmvlirc9b": true,
    "cmvlirs5z": true
   },
@@ -411,7 +412,7 @@
   "providerPhone": "",
   "wifiName": "RT-5GPON-48D6",
   "nearby": "",
-  "notes": "",
+  "notes": "Сверка Apart Sharing, 25.12.2026: 61,3 м² (в паспорте 62), евро-3, 2 кровати 160×200 и диван 140×200, 2 санузла (ванна и душ), окна ЮЗ/ЮВ во двор, проточник Electrolux. Залог 10000. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -496,18 +497,74 @@
    "bed160": 2,
    "sofa": 1
   },
-  "secretFilled": [
-   "access",
-   "wifiPass"
-  ],
-  "enc": "kfKSvcxsyXxHradd6p3dYBco6+dd3jjamNrPxkDyo/flsVQDcgb0FSZsaj90E+I6jtQyJX58vuzh1YWTE7utyaIZEWnmzucNmC7uJ3uASZ/184o4EFBLKiN7koQ86KcaDFhGqewgTEsmFvNMyqquaEUyxiSLfsldt2fzdZFdBW8MDJWSePsGbJEHR88HC+GjMxLKVjUBTja8MfHmqoYv/Y5DvdtRIvJoUSFMNI+aXO6LqjPz5XPHyW9DnVxMZk+lfxwBh4k=",
   "launch": "2024-07",
   "listings": {
    "site": {
     "on": true,
     "url": "https://merinohome.ru/Black"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_61_m_714_et._4164870321"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1831387"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid11346304/merino_home_black_river_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-black-river/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/304522903/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/457116/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-black-river-212467984-10771647"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/8829782019083190272/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-beloostrovskaya-street"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-9368264"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1917165/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/hotels/rossiya/sankt-peterburg/merino_home___merino_houm_na_beloostrovskoy_10_apartamenty/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/1a6d3a95-e99c-4a5e-a396-62943455ad25"
+   },
+   "zhilibyli": {
+    "on": true,
+    "url": "https://zhilibyli.ru/rossiya/leningradskaya-oblast/sankt-peterburg/apartamentykvartiry/kvartira-merino-home-black-river"
    }
-  }
+  },
+  "secretFilled": [
+   "access",
+   "wifiPass"
+  ],
+  "enc": "kfKSvcxsyXxHradd6p3dYBco6+dd3jjamNrPxkDyo/flsVQDcgb0FSZsaj90E+I6jtQyJX58vuzh1YWTE7utyaIZEWnmzucNmC7uJ3uASZ/184o4EFBLKiN7koQ86KcaDFhGqewgTEsmFvNMyqquaEUyxiSLfsldt2fzdZFdBW8MDJWSePsGbJEHR88HC+GjMxLKVjUBTja8MfHmqoYv/Y5DvdtRIvJoUSFMNI+aXO6LqjPz5XPHyW9DnVxMZk+lfxwBh4k="
  },
  {
   "id": "o-04",
