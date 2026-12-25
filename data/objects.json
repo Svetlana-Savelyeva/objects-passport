@@ -15073,6 +15073,7 @@
    "ac": true,
    "washer": true,
    "oven": true,
+   "microwave": true,
    "tv": true,
    "iron": true,
    "hairdryer": true,
@@ -15084,7 +15085,8 @@
    "vacuum": true,
    "alice": true,
    "cmvlirc9b": true,
-   "cmvlirs5z": true
+   "cmvlirs5z": true,
+   "cmxzzwr4p": true
   },
   "photos": [
    {
@@ -15143,7 +15145,7 @@
     "value": ""
    }
   ],
-  "address": "Дальневосточный пр. 19/1",
+  "address": "Дальневосточный пр-кт, д 19 к 1 стр 1, кв 727",
   "apt": "727",
   "district": "Невский • Правый берег",
   "districtColor": "#ff8f59",
@@ -15180,7 +15182,7 @@
   "ukOffice": "",
   "ukNotes": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing 25.12.2026: 2 гостя, 15/12, 12 этаж, 5 подъезд, залог 5000; остальные поля каталога пока пусты. Циан 337502508 подтверждает кровать 160×200, духовку, СВЧ, панорамный балкон, стиралку, утюг, фен, ТВ, Wi-Fi. Площадь 28 м² в этой карточке и Авито против 25 м² паспорта — уточнить. В объявлении 25 минут пешком до Большевиков, паспорт 20 — проверить маршрут. Ссылки по текущей строке отдела продаж.",
   "listings": {
    "site": {
     "on": true,
@@ -15189,6 +15191,18 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_28_m_1_krovat_8505875946"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2424436"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/90-elli/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/337502508/"
    }
   },
   "tasks": [],
