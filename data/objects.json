@@ -1594,7 +1594,7 @@
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/mleko"
    },
    {
     "label": "Счетчики",
@@ -1658,7 +1658,52 @@
   "ukApp": "",
   "ukOffice": "",
   "ukNotes": "",
-  "listings": {},
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/mleko"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_40_m_2_krovati_7972302788"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2280912"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13863513/merino_home_mlechny_put_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-mlechnyi-put-1-k-kv-v-blagorodnykh-nebesnykh-ottenkakh/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/328868962/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/480784/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-mlechny-put-212467984-14974014"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/8099646704230638336/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2119274/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/a1c62623-6fc0-4cb7-b666-44d64bba6ff6"
+   }
+  },
   "tasks": [],
   "sleep": {
    "bed160": 1,
