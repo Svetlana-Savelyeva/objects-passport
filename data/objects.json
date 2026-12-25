@@ -10046,39 +10046,52 @@
   "metroLine": "Красный",
   "metro": "пр. Ветеранов",
   "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "parking": "Гостевые места рядом с комплексом.",
   "photoLink": "https://drive.google.com/file/d/1tknC3SpU_zzTcvqFKJ59JyN09SMf6tcn/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "32",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": false,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "bath": true,
+   "steamer": true,
+   "coffee": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 32 м², 4 гостя, кровать и раскладной диван. Старый заголовок Авито указывает 42 м², проверить площадь. Совмещённый санузел с ванной (Квартирка). Проточник, питьевой фильтр, до метро около 20 минут на транспорте по Квартирке, пеший маршрут не подтверждён. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i64"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/Lumo"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — в ванной; свет — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сентябрь 2025, актуальность уточнять)"
    },
    {
     "label": "Дополнительное белье",
@@ -10121,6 +10134,75 @@
    }
   ],
   "order": 64,
+  "apt": "254",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/Lumo"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_42_m_2_krovati_7300714663"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2021852"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13317762/merino_home_lumo_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-lumo-uiutnaia-kvartira-s-otdelnoi-spalnei-v-maloetazhnom-zhilom-komplekse/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/316850893"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/458635/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-lumo-212467984-13085281"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/3621325867771070208/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-on-novosergievskaya-street"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12092812"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2040677/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/hotels/rossiya/sankt-peterburg/merino_home_lumo___merino_houm_lumo_apartamenty/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
