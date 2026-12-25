@@ -2036,7 +2036,7 @@
   "parking": "Платная городская, либо в подземной паркинге за 300 руб.",
   "photoLink": "https://drive.google.com/file/d/1aB_6xCZLMkBAQzI7jU9-67L7eqhW0jU-/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
+  "area": "29",
   "rooms": "Студия",
   "beds": "3",
   "guests": "3",
@@ -2069,7 +2069,7 @@
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/yard"
    },
    {
     "label": "Счетчики",
@@ -2133,7 +2133,52 @@
   "ukApp": "",
   "ukOffice": "",
   "ukNotes": "",
-  "listings": {},
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/yard"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_29_m_2_krovati_8004537373"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2291090"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13867490/merino_home_yard_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/permalink/411199254"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/329350218/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/481327/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-yard-212467984-15259740"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/2875926617931641856/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2124495/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/7f4ef376-f9bf-4aa8-9f63-6dbb77e31180"
+   }
+  },
   "tasks": [],
   "sleep": {
    "bed160": 1,
