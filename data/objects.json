@@ -15007,50 +15007,67 @@
   "city": "Ижевск",
   "district": "Ижевск",
   "districtColor": "#1f9e78",
-  "entrance": "",
-  "floor": "",
+  "entrance": "1",
+  "floor": "12",
   "coords": "",
   "nav": "",
   "metroLine": "",
   "metro": "",
   "metroWalk": "",
-  "parking": "",
+  "parking": "Бесплатная общественная вокруг ЖК",
   "photoLink": "",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "35",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "bath": true,
+   "shower": false,
+   "coffee": true,
+   "kettle": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 1-комнатная, 4 гостя, кровать 160×200 и раскладной диван с топпером; 35 м² по Avito. ЖК Скандинавия, 12 этаж, лоджия, ПММ, духовка, кофемашина, стиральная машина, бойлер, 2 Smart TV, утюг, видеозвонок, ванна. Кондиционера нет, вентилятор. Фен, микроволновка, чайник, Wi-Fi по Квартирке; фильтра нет в AШ, в объявлении есть — уточнить. В объявлении указан VR-шлем, актуальность неизвестна. Залог 5000. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/izh02"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/noya"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода в санузле, свет в общем коридоре"
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (09.09.2025)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "Топпер и комплект для 3–4 гостей в шкафу спальни, серые кофры"
    },
    {
     "label": "Собственник",
@@ -15089,6 +15106,71 @@
    }
   ],
   "order": 2002,
+  "apt": "75",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/noya"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/izhevsk/kvartiry/1-k._kvartira_35_m_2_krovati_7555996954"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2141827"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/izhevsk/mid13393046/merino_home_noya_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/izhevsk/novaia-1k-kvartira-ot-merino-home-v-sovremennom-zhilom-komplekse-skandinaviia/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://izhevsk.cian.ru/rent/flat/320727225/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/462114/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-noya-212467984-13150659"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/2628393879201519872/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/izhevsk/merino-home-on-vasnetsova-street-2k1"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12187076"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/izhevsk/flats/2052960/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [],
   "enc": ""
  }
