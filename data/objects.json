@@ -12971,32 +12971,50 @@
   "nav": "https://yandex.ru/maps/-/CPtb5PkX",
   "metroLine": "Красный",
   "metro": "Владимирская",
-  "metroWalk": "",
+  "metroWalk": "2",
   "parking": "Платная",
   "photoLink": "https://drive.google.com/file/d/1Lcdox_yYahKyyhOoKukiw2YSX312k9WA/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "22",
+  "rooms": "Студия",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "boiler": true,
+   "dishwasher": false,
+   "ac": false,
+   "washer": true,
+   "oven": false,
+   "microwave": true,
+   "tv": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": false,
+   "shower": true,
+   "steamer": true,
+   "coffee": false,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: двухуровневая студия, 4 гостя, матрас на втором уровне и диван 160×200 по Квартирке. Площадь 22 м² по Avito. Душ, бойлер, стиральная машина, ТВ; СВЧ, фен, отпариватель, чайник, Wi-Fi по Квартирке. Платная парковка, 20:00–08:00 бесплатно по каталогу (проверять актуальность). Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i81"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/Clinker"
    },
    {
     "label": "Счетчики",
@@ -13047,10 +13065,10 @@
    }
   ],
   "order": 81,
-  "apt": "",
+  "apt": "2, апартамент 6",
   "launch": "",
-  "checkIn": "",
-  "checkOut": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
   "payer": "",
   "netNotes": "",
   "ukName": "",
@@ -13060,7 +13078,52 @@
   "ukApp": "",
   "ukOffice": "",
   "ukNotes": "",
-  "listings": {},
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/Clinker"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_22_m_2_krovati_8036815219"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2298263"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13871143/merino_home_klinker_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-klinker-uiutnaia-studiia-v-samom-tsentre-peterburga/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/329486826/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/481800/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-quotklinkerquot-212467984-15353093"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4648170078919061504/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start/?hotel_id=892961"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2126744/"
+   }
+  },
   "tasks": [],
   "sleep": {},
   "secretFilled": [
