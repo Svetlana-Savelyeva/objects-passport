@@ -13649,32 +13649,50 @@
   "nav": "https://yandex.com/maps/-/CTeZZ8NM",
   "metroLine": "Фиолетовый",
   "metro": "Садовая",
-  "metroWalk": "",
+  "metroWalk": "11",
   "parking": "Бесплатная во дворе. Заезд по пульту",
   "photoLink": "https://drive.google.com/file/d/14OW14e0JL0TlnCyUFJoAAN_o0h6klhKJ/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "97",
+  "rooms": "2",
+  "beds": "6",
+  "guests": "6",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": false,
+   "bath": true,
+   "shower": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: евро-3, 2 спальни и кухня-гостиная, 97 м² по Квартирке, 6 гостей: кровати 180×200 и 160×200, диван 160×200. Два санузла, ванна и душевая. Кондиционер в одной спальне, ПММ, духовка, кофемашина, стиральная машина с сушкой, бойлер, камера; телевизор, СВЧ, фен, утюг, чайник, Wi-Fi по Квартирке. Четвёртый этаж без лифта; до Садовой/Спасской 11 минут, Сенной 13. Залог 10000 ₽. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i86"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/capella"
    },
    {
     "label": "Счетчики",
@@ -13725,6 +13743,63 @@
    }
   ],
   "order": 86,
+  "apt": "15",
+  "launch": "",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/capella"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_97_m_3_krovati_8164139248"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2350122"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13956678/merino_home_kapella_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/permalink/411205129/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/331691246/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/485927/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.ru/market/product/merino-home-kapella-212467984-16370371"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/3199182660160784384/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2156023/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
