@@ -12809,28 +12809,42 @@
   "nav": "https://yandex.ru/maps/-/CPtbJC7s",
   "metroLine": "Красный",
   "metro": "Балтийская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "11",
+  "parking": "Парковка вокруг ЖК (бесплатная по Островку).",
   "photoLink": "https://drive.google.com/file/d/1fvogHiHzmsVvwRbsFk9clulaN5NkuG36/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "60",
+  "rooms": "2",
+  "beds": "5",
+  "guests": "5",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "elevator": true,
+   "bath": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 60 м² по Циан/Островку, 2 комнаты, 5 гостей, две кровати 160×200 и 140×200 по Циан и раскладное кресло. В AШ залог 0, требует сверки. Ванна, ПММ, духовка, рожковая кофемашина, стиральная машина, кондиционер, балкон, камера, Smart TV; СВЧ, чайник, фильтр, лифт, Wi-Fi по Циан/Островку. Бойлер в каталоге «Нет?» — не подтверждён. До Балтийской 11 мин по Циан. Ссылки по таблице отдела продаж; вместо публичной страницы своего сайта указана инструкция, не дублировать её как объявление.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i80"
    },
    {
     "label": "Страница на сайте",
@@ -12885,6 +12899,59 @@
    }
   ],
   "order": 80,
+  "apt": "428",
+  "launch": "",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_60_m_3_krovati_8067989423"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2308898"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13903128/merino_home_selesta_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-selesta-kachestvennoe-osnashchenie-i-produmannaia-planirovka/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/330076181/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/482671/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-quotselestaquot-212467984-15547698"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/2725762632967652608/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2133080/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
