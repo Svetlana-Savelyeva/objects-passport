@@ -10750,36 +10750,52 @@
   "nav": "https://yandex.ru/maps/-/CPtbBOju",
   "metroLine": "Зеленый",
   "metro": "Елизаровская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "5",
+  "parking": "Бесплатная общественная парковка во дворе или вдоль улицы.",
   "photoLink": "https://drive.google.com/file/d/1aWuBep9bDtKw0vbIBJnAhAHXXZQsmRJj/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "58",
+  "rooms": "2",
+  "beds": "5",
+  "guests": "5",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": false,
+   "bath": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 58 м², 2 комнаты, 5 гостей, залог 5000 ₽. Кровать, диван 140×200, односпальная тахта: ширина кровати 140 в каталоге/160 на сайте, тахта 80/90 соответственно, требует уточнения. Окна на две стороны, открытый балкон, раздельный санузел с ванной (Алеан), газовая колонка для горячей воды, встроенный фильтр, DeLonghi. Лифта нет (сайт). Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i68"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/maison"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — санузел; свет — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
@@ -10826,6 +10842,79 @@
    }
   ],
   "order": 68,
+  "apt": "40",
+  "launch": "",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/maison"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_58_m_3_krovati_7428740180"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2083317"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13365752/merino_home_maison_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/prostornaia-dvukh-komnatnaia-kvartira-dlia-vsei-semi/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/318769577"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/458712/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-maison-212467984-13087396"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4798992233815328000/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start/?hotel_id=763672"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12187074"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2041626/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/hotels/rossiya/sankt-peterburg/merino_home_maison___merino_houm_meyson_apartamenty/"
+   },
+   "zhilibyli": {
+    "on": true,
+    "url": "https://zhilibyli.ru/rossiya/leningradskaya-oblast/sankt-peterburg/apartamentykvartiry/kvartira-merino-home-maison"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
