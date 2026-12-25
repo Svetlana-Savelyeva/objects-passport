@@ -13145,32 +13145,48 @@
   "nav": "https://yandex.ru/maps/-/CPtbJOKj",
   "metroLine": "Зеленый",
   "metro": "Ломоносовская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "11",
+  "parking": "Бесплатная вокруг дома",
   "photoLink": "https://drive.google.com/file/d/1vExqzqTexVLciApI2tk0hyRgQ2ReF0Cn/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "41",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": true,
+   "shower": false,
+   "coffee": true,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 1 комната, 4 гостя, кровать 160×200 и диван 140 см (Квартирка). 41 м² по Avito, мини-балкон открыт, газовая колонка (не бойлер), газовая духовка, ПММ, кофемашина, проектор (ТВ не подтверждён), стиральная машина, раздельный санузел с ванной. СВЧ, фен, утюг, чайник, Wi-Fi, лифт, фильтр воды по Квартирке. Расстояние 11 мин по карточке Квартирки, в тексте указано 5 мин. Залог в AШ 500 ₽, в объявлении 5000 ₽ — уточнить. Ссылки из отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i82"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/Polly"
    },
    {
     "label": "Счетчики",
@@ -13221,10 +13237,10 @@
    }
   ],
   "order": 82,
-  "apt": "",
+  "apt": "133",
   "launch": "",
-  "checkIn": "",
-  "checkOut": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
   "payer": "",
   "netNotes": "",
   "ukName": "",
@@ -13242,6 +13258,42 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_41_m_2_krovati_8068769276"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2315063"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13903127/merino_home_polli_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/permalink/411193086"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/330352958/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/483239/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-quotpolliquot-212467984-15604794"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/2620258033648004864/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start/?hotel_id=907171"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2141259/"
    }
   },
   "tasks": [],
