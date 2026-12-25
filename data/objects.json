@@ -9015,44 +9015,57 @@
   "nav": "https://yandex.ru/maps/-/CPtb5029",
   "metroLine": "Синий",
   "metro": "Московская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "5",
+  "parking": "Гостевые места рядом с домом.",
   "photoLink": "https://drive.google.com/file/d/17byAoSRLH3pieGyM7ryY2z_HkW8jWUvr/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "68",
+  "rooms": "3",
+  "beds": "6",
+  "guests": "6",
   "ceiling": "",
   "floorsTotal": "",
-  "view": "",
-  "amenities": {},
+  "view": "Юг и север",
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "tv": true,
+   "iron": true,
+   "bath": true,
+   "coffee": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 68 м², 3 комнаты, 6 гостей, две кровати по 160×200 (Квартирка) и раскладной диван, залог 10000 ₽. Раздельный санузел, ванна по фото 20240615DSC07755.jpg в архиве 58. Aura. Камера присутствует, часто не работает по каталогу. Капсульная кофемашина, питьевой фильтр, бойлер Thermex, два ТВ. 5 мин пешком до метро по Квартирке. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i58"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/aura"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — над унитазом; свет — небольшой ящик в коридоре около входной двери."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет, собственник против (каталог)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В диване"
    },
    {
     "label": "Собственник",
@@ -9091,6 +9104,75 @@
    }
   ],
   "order": 58,
+  "apt": "51",
+  "launch": "",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "Собственник",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/aura"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/3-k._kvartira_68_m_310_et._4101039246"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1812850"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid11324166/merino_home_aura_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-aura"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/303750309/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/458028/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-aura-212467984-10772705"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/9151865641644486400/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-peterburg/merino-home-aura-apartments-merino-home-aura"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-9368939"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1916234/"
+   },
+   "zhilibyli": {
+    "on": true,
+    "url": "https://zhilibyli.ru/rossiya/leningradskaya-oblast/sankt-peterburg/apartamentykvartiry/kvartira-merino-home-aura"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
