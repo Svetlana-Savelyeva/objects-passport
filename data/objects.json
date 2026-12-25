@@ -12128,36 +12128,52 @@
   "nav": "https://yandex.ru/maps/-/CPtbJMlw",
   "metroLine": "Зеленый",
   "metro": "Ломоносовская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "7",
+  "parking": "Бесплатная общественная парковка во дворе.",
   "photoLink": "https://drive.google.com/file/d/1hyjpdJnD-rybrypFB0QwKtHGmR-TUoiB/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "54",
+  "rooms": "2",
+  "beds": "6",
+  "guests": "6",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": false,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 6 гостей, залог 4999 ₽. Площадь 54 м², 2 отдельные комнаты по официальному сайту (в каталоге 2евро). Сайт: две кровати 160×200 и диван 140×200; каталог: одна кровать и два дивана, состав уточнить. Раздельный санузел с ванной, газовая колонка, фильтр, ПММ, кофемашина, стиральная машина, утюг, фен, СВЧ, чайник, телевизор и проектор по объявлению, лифт, Wi-Fi. Ссылки по таблице отдела продаж; Островок в таблице ошибочно ведёт на Фриду, исключён.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i76"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/hazel"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — встроенный шкаф санузла; свет — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
@@ -12204,6 +12220,63 @@
    }
   ],
   "order": 76,
+  "apt": "23",
+  "launch": "",
+  "checkIn": "16:00",
+  "checkOut": "11:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/hazel"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_54_m_3_krovati_7812787933"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2212684"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-hazel/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/325038890/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/484844/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-hazel-212467984-14476895"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4308650117556264960/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=867521"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2082752/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
