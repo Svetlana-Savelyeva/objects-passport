@@ -14832,50 +14832,67 @@
   "city": "Ижевск",
   "district": "Ижевск",
   "districtColor": "#1f9e78",
-  "entrance": "",
-  "floor": "",
+  "entrance": "2",
+  "floor": "22",
   "coords": "",
   "nav": "",
   "metroLine": "",
   "metro": "",
   "metroWalk": "",
-  "parking": "",
+  "parking": "Бесплатная у дома, свободных мест может не быть",
   "photoLink": "",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "34",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "bath": false,
+   "shower": true,
+   "coffee": true,
+   "kettle": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026 и сайт Merino Home: 34 м², евро-2, 4 гостя, кровать 160×200 и диван 120×200 для детей или двух взрослых. 22 этаж, панорама города и закат, неутеплённая лоджия, душ, 2 кондиционера/2 Smart TV, ПММ, духовка с СВЧ, стиральная машина, бойлер, утюг, видеозвонок, кофемашина капсульная Nespresso (в Квартирке рожковая — уточнить), фильтр-кувшин, фен, чайник, Wi-Fi. Залог 5000. Метро в Ижевске нет. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/izh01"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/savy"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода в санузле, свет в общем коридоре"
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (собственник против)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В скубах в гардеробной"
    },
    {
     "label": "Собственник",
@@ -14914,6 +14931,71 @@
    }
   ],
   "order": 2001,
+  "apt": "292",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/savy"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/izhevsk/kvartiry/1-k._kvartira_335_m_2_krovati_7300395141"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2022033"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/izhevsk/mid13317726/merino_home_savy_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/izhevsk/merino-home-savy-kvartira-s-umopomrachitelnym-vidom-v-samom-tsentre-izhevska/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/316850716"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/459043/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-s196vy-212467984-13150490"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4209629744429013760/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/izhevsk/merino-home-at-304a-karl-marx-street"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12091256"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/izhevsk/flats/2041918/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [],
   "enc": ""
  },
