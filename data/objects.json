@@ -11451,32 +11451,44 @@
   "nav": "https://yandex.ru/maps/-/CPtbFEiR",
   "metroLine": "Зеленый",
   "metro": "Приморская",
-  "metroWalk": "",
+  "metroWalk": "17",
   "parking": "Платная. Но можно припарковаться у Ленты",
   "photoLink": "https://drive.google.com/file/d/1MA--gNoE5pNiMeHjG4xxzAqbXnsKx7Nc/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "24",
+  "rooms": "Студия",
+  "beds": "2",
+  "guests": "2",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "oven": false,
+   "tv": true,
+   "hairdryer": true,
+   "shower": true,
+   "coffee": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 24 м² по сайту, студия, 2 гостя, диван Askona Trenton 160×200, залог 5000 ₽. Панорама Лахты и Газпром Арены, встроенный климат-контроль, душ, бойлер, фильтр, ПММ, кофемашина, ТВ/приставка, фен, Wi-Fi (сайт). Ссылки по таблице отдела продаж; Bronevik совпадает с №71 и требует проверки, OneTwoTrip — внутренняя ссылка.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i72"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/view"
    },
    {
     "label": "Счетчики",
@@ -11527,6 +11539,63 @@
    }
   ],
   "order": 72,
+  "apt": "104",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/view"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_24_m_1_krovat_7876840829"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2240701"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13727121/merino_home_view_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/72-view/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/326396754/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/484856/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-view-212467984-14687736"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/7125227409730329344/"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2093778/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
