@@ -26,9 +26,11 @@
   "view": "Открывается прекрасный вид с панорамного балкона на улицу. Но не шумную",
   "amenities": {
    "loggia": true,
+   "dishwasher": false,
    "ac": true,
    "washer": true,
    "dryer": true,
+   "oven": false,
    "microwave": true,
    "tv": true,
    "hairdryer": true,
@@ -41,6 +43,7 @@
    "kettle": true,
    "blackout": true,
    "vacuum": true,
+   "cctv": true,
    "cmvlirc9b": true,
    "cmvlirs5z": true
   },
@@ -49,7 +52,7 @@
   "providerPhone": "",
   "wifiName": "TP_Link_58CD_5G",
   "nearby": "Поблизости аэропорт Пулково, ТРЦ Лето, TermoLand (аква-комлекс)",
-  "notes": "",
+  "notes": "Сверка Apart Sharing, 25.12.2026: окна на запад, кровать 160×200, стиральная машина с сушкой, капсульная кофемашина 3 в 1, душ, проточник, видеозвонок. Залог 5000. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -126,9 +129,53 @@
    "site": {
     "on": true,
     "url": "https://merinohome.ru/zeus"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25m_1824et._2917108928"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1471667"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid10460628/merino_home_zeus_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/01-zeus/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/285933201/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-385978.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/merinohome?w=product-212467984_8716663"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/3378074325046285824/"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/merino-khoum-zeus-8237807"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1689354/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/099b30bc-7c29-411e-b210-6a86a733eecd"
    }
   },
-  "launch": "",
+  "launch": "2020-11",
   "netNotes": "",
   "tasks": [],
   "secretFilled": [
