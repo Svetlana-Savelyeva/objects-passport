@@ -1862,7 +1862,7 @@
   "id": "o-11",
   "num": "11",
   "name": "Высота",
-  "address": "Железнодорожный пр-кт, д 14 к",
+  "address": "Железнодорожный пр-кт, д 14 к 1, кв 1280",
   "city": "Санкт-Петербург",
   "district": "Невский • Левый берег",
   "districtColor": "#ceff9f",
@@ -1885,6 +1885,8 @@
   "view": "Квартира находится на 17 этаже, отсюда можно любоваться видами большого города. Просторный балкон и панорамное остекление, только способствует этому.",
   "amenities": {
    "balcony": true,
+   "dishwasher": false,
+   "ac": false,
    "washer": true,
    "oven": true,
    "microwave": true,
@@ -1895,9 +1897,11 @@
    "bath": true,
    "shower": true,
    "flowheater": true,
+   "coffee": false,
    "kettle": true,
    "blackout": true,
    "vacuum": true,
+   "cctv": false,
    "cmvlirc9b": true,
    "cmvlirs5z": true,
    "cmxzzwr4p": true,
@@ -1909,7 +1913,7 @@
   "providerPhone": "",
   "wifiName": "MerinoHome",
   "nearby": "👨‍👩‍👧‍👦 Для отдыха с семьей:\n\nПросторные детские площадки во дворе (закрытые от посторонних и автомобилей дворы с чудесным выбором детских площадок)!\nЗахватывающий Дино Парк и аттракционы в парке им. Бабушкина\nЖивописный Ивановский карьер – идеальное место для прогулок и отдыха\n🏥 Для тех, кто приехал по делам:\n\nНИПНИ им. Бехтерева – ведущий научный институт\nСПб ГБУЗ Госпиталь для ветеранов войн и центр реабилитации\nЦентр физической культуры, спорта и здоровья Невского района\nСтадион \"Октябрьский\"",
-  "notes": "",
+  "notes": "Сверка Apart Sharing, 25.12.2026: 34 м², евро-2, 4 гостя, кровать 160×200 или 140×200 (уточнить), диван 140×200. Панорамная лоджия, окна на восток, ванна, проточник указан предположительно. Парковка бесплатная общественная, одно платное место в паркинге. Залог 5000. Ссылки по таблице; общие ссылки на здание Bronevik/Алеан не добавлены.",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -1921,11 +1925,11 @@
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — над унитазом, электричество — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (по каталогу Apart Sharing на 25.12.2026)."
    },
    {
     "label": "Дополнительное белье",
@@ -1969,7 +1973,7 @@
   ],
   "order": 11,
   "apt": "1280",
-  "launch": "",
+  "launch": "2022-03",
   "checkIn": "15:00",
   "checkOut": "12:00",
   "payer": "",
@@ -1989,6 +1993,46 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_34_m_2_krovati_2373725243?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiI1WHVQYUVTOHhsb3RySFNUIjt9Do7_mj8AAAA&guestsDetailed=%7B%22version%22%3A1%2C%22totalCount%22%3A2%2C%22adultsCount%22%3A2%2C%22children%22%3A%5B%5D%7D&checkIn=2027-02-01&checkOut=2027-02-28"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/997713"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13096892/merino_home_sky_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-sky-411033398/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/273597326/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-331742.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?section=album_2&w=product-212467984_7254361%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/7398021584879805952/"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-8237801"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1359193/"
+   },
+   "arendago": {
+    "on": true,
+    "url": "https://arendago.ru/details/3373827b-409c-49ed-bbcd-647d4754a43c"
    }
   },
   "tasks": [],
