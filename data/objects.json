@@ -11277,32 +11277,46 @@
   "nav": "https://yandex.ru/maps/-/CPtbFEiR",
   "metroLine": "Зеленый",
   "metro": "Приморская",
-  "metroWalk": "",
+  "metroWalk": "17",
   "parking": "Платная. Но можно припарковаться у Ленты",
   "photoLink": "https://drive.google.com/file/d/1ynM_gS-3uSQ9TXiuvR81PYSEfn0jBNya/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "24",
+  "rooms": "Студия",
+  "beds": "2",
+  "guests": "2",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": false,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "shower": true,
+   "coffee": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: помещение 103Н, студия 24 м² по сайту, 2 гостя, диван Askona Trenton 160×200, залог 5000 ₽. Душ и бойлер подтверждены фото и каталогом, встроенный климат-контроль, ПММ, кофемашина, стиральная машина, встроенный фильтр, ТВ/Xbox, фен, утюг и доска в коридоре. Счётчики предположительно в общем коридоре, не подтверждено. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i71"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/future"
    },
    {
     "label": "Счетчики",
@@ -11353,6 +11367,71 @@
    }
   ],
   "order": 71,
+  "apt": "103Н",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/future"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_24_m_1_krovat_7780918629"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2206779"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13668303/merino_home_future_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-future/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/324767487/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/484833/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-future-212467984-14477110"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/864025220585650688/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start/?hotel_id=867511"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12392687"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2079709/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
