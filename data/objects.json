@@ -2762,7 +2762,9 @@
   "view": "На улицу. Вид так себе если честно (гостям так не говорим, но как видовой объект точно не продаем)",
   "amenities": {
    "loggia": true,
+   "boiler": false,
    "dishwasher": true,
+   "ac": false,
    "washer": true,
    "oven": true,
    "microwave": true,
@@ -2772,8 +2774,10 @@
    "elevator": true,
    "workspace": true,
    "bath": true,
+   "coffee": false,
    "kettle": true,
    "vacuum": true,
+   "cctv": false,
    "cmvliqqrp": true,
    "cmvlirs5z": true
   },
@@ -2782,7 +2786,7 @@
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Сверка Apart Sharing, 25.12.2026: 36 м², 3 гостя, кровать и раскладное кресло, балкон, раздельный санузел с ванной, кувшин-фильтр, Smart-TV. Залог 5000. Ссылки по текущей строке «Куб».",
   "custom": [
    {
     "label": "Инструкция по заезду",
@@ -2842,7 +2846,7 @@
   ],
   "order": 16,
   "payer": "Дмитрий Дидейкин",
-  "apt": "",
+  "apt": "788",
   "checkIn": "15:00",
   "checkOut": "12:00",
   "ukName": "",
@@ -2856,16 +2860,51 @@
    "bed140": 1,
    "sofasm": 1
   },
-  "secretFilled": [
-   "access"
-  ],
-  "enc": "wROyATNUxVmXeckWRxN5NGHxYQdxT8ATgDrfSYgkfKpoUahhOWCCNj1h9HN/9wdW043debpkmPYXhLyPfUW+ZQ9PVl+eKjOgfp8fp/M4eNNjAn+3gqbK24vkSocORBggC/qRhfrLx9KE/pFDZCQoIrEwQMQP5r+SNj7pqswDILQ9Sg==",
   "listings": {
    "site": {
     "on": true,
     "url": "https://merinohome.ru/cube"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_36_m_2_krovati_7780694429"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2204401"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/permalink/411033449"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/324640598/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/484648/"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/4457306177816455680/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=867501"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2078556/"
    }
-  }
+  },
+  "launch": "",
+  "netNotes": "",
+  "tasks": [],
+  "secretFilled": [
+   "access"
+  ],
+  "enc": "wROyATNUxVmXeckWRxN5NGHxYQdxT8ATgDrfSYgkfKpoUahhOWCCNj1h9HN/9wdW043debpkmPYXhLyPfUW+ZQ9PVl+eKjOgfp8fp/M4eNNjAn+3gqbK24vkSocORBggC/qRhfrLx9KE/pFDZCQoIrEwQMQP5r+SNj7pqswDILQ9Sg=="
  },
  {
   "id": "o-17",
