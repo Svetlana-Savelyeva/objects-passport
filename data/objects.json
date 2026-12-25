@@ -2584,7 +2584,7 @@
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/world"
    },
    {
     "label": "Счетчики",
@@ -2636,7 +2636,7 @@
   ],
   "order": 18,
   "apt": "106",
-  "launch": "",
+  "launch": "2022-04",
   "checkIn": "15:00",
   "checkOut": "12:00",
   "payer": "",
@@ -2648,7 +2648,56 @@
   "ukApp": "",
   "ukOffice": "",
   "ukNotes": "",
-  "listings": {},
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/world"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/2-k._kvartira_38m_1112et._2373620065"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1048627"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid10007531/merino_home_world_apartments/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/18-world/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/273065383/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/russia/sankt-peterburg/apartment-337210.html"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market-212467984?section=album_2&w=product-212467984_7254543%2Fquery"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.ya.ru/offer/6820547818011664896/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=315704"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-8237810"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1430881/"
+   }
+  },
   "tasks": [],
   "sleep": {},
   "secretFilled": [
