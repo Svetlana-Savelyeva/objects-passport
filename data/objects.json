@@ -9192,32 +9192,45 @@
   "nav": "https://yandex.ru/maps/-/CPtb5PkX",
   "metroLine": "Фиолетовый",
   "metro": "Звенигородская",
-  "metroWalk": "",
+  "metroWalk": "2",
   "parking": "Платная",
   "photoLink": "https://drive.google.com/file/d/1qDXCvPA2LueyAMD4cRKT9nmZF5izxso0/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "22",
+  "rooms": "Студия",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
-  "view": "",
-  "amenities": {},
+  "view": "Юго-восток, во двор",
+  "amenities": {
+   "balcony": false,
+   "boiler": true,
+   "dishwasher": false,
+   "ac": false,
+   "washer": true,
+   "oven": false,
+   "tv": true,
+   "shower": true,
+   "steamer": true,
+   "coffee": false,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 22 м², студия, 4 гостя: двуспальное место на антресоли и диван 160×200 (Квартирка). Совмещённый санузел с душем (архив 59. Attis, фото 20240825DSC04909-Enhanced-NR.jpg). Интернет оплачивает собственник других апартаментов этого крыла, провайдер не указан. До Владимирской 2 мин пешком (Квартирка). Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i59"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/attis"
    },
    {
     "label": "Счетчики",
@@ -9225,11 +9238,11 @@
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сентябрь 2025, актуальность уточнять)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В диване"
    },
    {
     "label": "Собственник",
@@ -9268,6 +9281,75 @@
    }
   ],
   "order": 59,
+  "apt": "2, апартамент 5",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/attis"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_22_m_2_krovati_4100732914"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1812893"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid11324165/merino_home_attis_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-attis/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/303751523/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/458034/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-attis-212467984-10772763"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/5105286705480791040/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-attis-apartments-merino-home-attis"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-9368940"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1916237/"
+   },
+   "zhilibyli": {
+    "on": true,
+    "url": "https://zhilibyli.ru/rossiya/leningradskaya-oblast/sankt-peterburg/apartamentykvartiry/kvartira-merino-home-attis-b896b"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
