@@ -10396,44 +10396,60 @@
   "nav": "https://yandex.ru/maps/-/CPtbBNII",
   "metroLine": "Зеленый",
   "metro": "Ломоносовская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "10",
+  "parking": "Гостевые места у ЖК, платная парковка неподалёку; одно место в паркинге за отдельную плату.",
   "photoLink": "https://drive.google.com/file/d/1wB_4Ao3nLlAr1vfgPj8711rpbzwBm5n2/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "33",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "bath": true,
+   "coffee": false,
+   "kettle": true,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 33 м² (на сайте 32 м², уточнить), 1-комнатная/евро-2, 4 гостя, кровать и диван 180 см по Квартирке; залог 5000 ₽. Лоджия, окна на улицу по каталогу. Ванна, микроволновка, чайник, фен и Wi-Fi подтверждены публичным объявлением Алеан. Ссылки по таблице отдела продаж и Алеан.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i66"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/natali"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Свет и тепло — общий коридор; вода — ванная."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Нет (сентябрь 2025, актуальность уточнять)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В шкафу"
    },
    {
     "label": "Собственник",
@@ -10472,6 +10488,71 @@
    }
   ],
   "order": 66,
+  "apt": "289",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/natali"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_33_m_2_krovati_7364279260"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2128262"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13346053/merino_home_natali_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-natali-nezhnaia-i-uiutnaia-2evro-kvartira-s-dizainerskim-remontom-menee-chem-v-10-minutakh-peshkom-ot-metro-lomonosovskaia/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/318075642"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/458711/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-natali-212467984-13087311"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=763667"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12187073"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2041624/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/hotels/rossiya/sankt-peterburg/merino_home_natali___merino_houm_natali_apartamenty/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
