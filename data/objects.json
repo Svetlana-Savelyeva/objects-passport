@@ -12468,28 +12468,44 @@
   "nav": "https://yandex.ru/maps/-/CPtNjGiF",
   "metroLine": "Красный",
   "metro": "Пушкинская",
-  "metroWalk": "",
+  "metroWalk": "6",
   "parking": "Бесплатная на заднем дворе",
   "photoLink": "https://drive.google.com/file/d/161KSo_EEFx0r--tYixML7rnduUXaPVLx/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "20",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": false,
+   "dishwasher": false,
+   "ac": true,
+   "washer": false,
+   "oven": false,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "shower": true,
+   "coffee": false,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 20 м², студия, 3 гостя, кровать и кресло. Кровать 180×200 twin по Квартирке, залог 5000 ₽. Душ, встроенный кондиционер; кухни нет, имеются холодильник, СВЧ, чайник, фильтр, ТВ, Wi-Fi, фен и утюг, лифт по Квартирке. Бойлер в здании предполагался, не подтверждён. Ссылки по таблице отдела продаж; вместо публичной страницы своего сайта указана инструкция, не дублировать её как объявление.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i78"
    },
    {
     "label": "Страница на сайте",
@@ -12544,6 +12560,63 @@
    }
   ],
   "order": 78,
+  "apt": "515",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_20_m_2_krovati_8132504845"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2338775"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13948426/merino_home_mansarda_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/permalink/411199255"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/331251949"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/485133/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.ru/market-212467984?w=product-212467984_16056716"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/1120615488579390208/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=918776"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2144702/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
