@@ -9373,40 +9373,53 @@
   "parking": "Бесплатная, нужно поискать место поблизости. Чтобы проехать через шлагбаум позвоните Евгению.",
   "photoLink": "https://drive.google.com/file/d/1wYot-UpyogG68jJZeJGkk7UDss2hyRHv/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "35",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
-  "view": "",
-  "amenities": {},
+  "view": "Восток",
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": false,
+   "tv": true,
+   "iron": true,
+   "bath": true,
+   "coffee": false,
+   "cctv": true,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 35 м², 1-комнатная, до 4 гостей, кровать 160×200 и раскладной диван. Совмещённый санузел с ванной (фото 20230426_DSC8735.jpg в архиве 60. Wings), питьевой фильтр, бойлер. Камера присутствует, не работает по каталогу. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i60"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/Wings"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — в санузле; свет — общий коридор."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (каталог)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В гардеробной"
    },
    {
     "label": "Собственник",
@@ -9445,6 +9458,63 @@
    }
   ],
   "order": 60,
+  "apt": "1462",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/Wings"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_35_m_2_krovati_4101191286"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/1812929"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13857712/merino_home_krylyya_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-wings/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/303760286/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/458202/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-wings-212467984-10772795"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://bronevik.com/ru/hotel/russia/saint-petersburg/merino-home-merino-home-on-srednerogatskaya-street"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/1916244/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
