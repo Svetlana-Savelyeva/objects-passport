@@ -10572,44 +10572,58 @@
   "nav": "https://yandex.ru/maps/-/CPtbB6ia",
   "metroLine": "Зеленый",
   "metro": "Приморская",
-  "metroWalk": "",
+  "metroWalk": "18",
   "parking": "Платная. Но можно проехать под шлагбаум позвонив по номеру, который там указан. Сказать, что на разгрузку",
   "photoLink": "https://drive.google.com/file/d/1v0sywuQypBqPMXv-zFkDAvh_bBJ0CPOy/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "25",
+  "rooms": "Студия",
+  "beds": "3",
+  "guests": "3",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
-  "provider": "",
+  "amenities": {
+   "balcony": true,
+   "boiler": true,
+   "dishwasher": true,
+   "ac": true,
+   "washer": true,
+   "microwave": true,
+   "tv": true,
+   "hairdryer": true,
+   "shower": true,
+   "steamer": true,
+   "coffee": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
+  "provider": "Ростелеком",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 25 м², студия, 3 гостя. Кровать 160×200 и раскладное кресло (сайт). Окна на запад, большая лоджия с качелью (ограничение 80 кг), встроенная СВЧ с функцией духовки, фильтр, Nespresso, бойлер, душ. Ссылки по таблице отдела продаж.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i67"
    },
    {
     "label": "Страница на сайте",
-    "value": ""
+    "value": "https://merinohome.ru/sola"
    },
    {
     "label": "Счетчики",
-    "value": ""
+    "value": "Вода — около унитаза; свет — общая лестничная клетка."
    },
    {
     "label": "Среднесрок (да/нет)",
-    "value": ""
+    "value": "Да (сентябрь 2025, актуальность уточнять)"
    },
    {
     "label": "Дополнительное белье",
-    "value": ""
+    "value": "В кровати в скубе"
    },
    {
     "label": "Собственник",
@@ -10648,6 +10662,75 @@
    }
   ],
   "order": 67,
+  "apt": "250",
+  "launch": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
+  "payer": "",
+  "netNotes": "",
+  "ukName": "",
+  "ukPhone": "",
+  "ukDispatch": "",
+  "ukEmail": "",
+  "ukApp": "",
+  "ukOffice": "",
+  "ukNotes": "",
+  "listings": {
+   "site": {
+    "on": true,
+    "url": "https://merinohome.ru/sola"
+   },
+   "avito": {
+    "on": true,
+    "url": "https://www.avito.ru/sankt-peterburg/kvartiry/kvartira-studiya_25_m_2_krovati_7492470344"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2113221"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13388302/merino_home_sola_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-sola/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://www.cian.ru/rent/flat/319505308"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/460342/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-sola-212467984-13087319"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/6562668183828967680/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=776691"
+   },
+   "onetwotrip": {
+    "on": true,
+    "url": "https://www.onetwotrip.com/ru/hotels/hotel/-12184814"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2042751/"
+   },
+   "alean": {
+    "on": true,
+    "url": "https://www.alean.ru/agency/hotels/rossiya/sankt-peterburg/merino_home_sola___merino_houm_sola_apartamenty/"
+   }
+  },
+  "tasks": [],
+  "sleep": {},
   "secretFilled": [
    "access"
   ],
