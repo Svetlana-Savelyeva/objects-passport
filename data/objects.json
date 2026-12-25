@@ -12636,28 +12636,45 @@
   "nav": "https://yandex.ru/maps/-/CPtbJNoe",
   "metroLine": "Синий",
   "metro": "Московская",
-  "metroWalk": "",
-  "parking": "Бесплатная, нужно поискать место поблизости",
+  "metroWalk": "25",
+  "parking": "Парковка вокруг ЖК (бесплатная по Квартирке).",
   "photoLink": "https://drive.google.com/file/d/14jF9ROOUAsgJTCMts_mB4jGB7sbGudZR/view?usp=drive_link",
   "extraLink": "",
-  "area": "",
-  "rooms": "",
-  "beds": "",
-  "guests": "",
+  "area": "35",
+  "rooms": "1",
+  "beds": "4",
+  "guests": "4",
   "ceiling": "",
   "floorsTotal": "",
   "view": "",
-  "amenities": {},
+  "amenities": {
+   "balcony": true,
+   "boiler": false,
+   "dishwasher": true,
+   "ac": false,
+   "washer": true,
+   "oven": true,
+   "microwave": true,
+   "tv": true,
+   "iron": true,
+   "hairdryer": true,
+   "elevator": true,
+   "bath": true,
+   "coffee": false,
+   "kettle": true,
+   "cctv": false,
+   "cmxzzwr4p": true
+  },
   "provider": "",
   "contract": "",
   "providerPhone": "",
   "wifiName": "",
   "nearby": "",
-  "notes": "",
+  "notes": "Каталог Apart Sharing, 25.12.2026: 35 м² (Квартирка), евро-2, 4 гостя, кровать 160×200 и диван 140×200 по объявлению. В AШ залог 0, Квартирка 5000 ₽ — уточнить. Ванна, ПММ, духовка, стиральная машина, балкон. СВЧ, ТВ, Wi-Fi, утюг, фен, чайник, лифт по Квартирке. До Московской 25 минут пешком по каталогу. Ссылки по таблице отдела продаж; вместо публичной страницы своего сайта указана инструкция, не дублировать её как объявление.",
   "custom": [
    {
     "label": "Инструкция по заезду",
-    "value": ""
+    "value": "https://merinohome.ru/i79"
    },
    {
     "label": "Страница на сайте",
@@ -12712,10 +12729,10 @@
    }
   ],
   "order": 79,
-  "apt": "",
+  "apt": "175",
   "launch": "",
-  "checkIn": "",
-  "checkOut": "",
+  "checkIn": "15:00",
+  "checkOut": "12:00",
   "payer": "",
   "netNotes": "",
   "ukName": "",
@@ -12733,6 +12750,42 @@
    "avito": {
     "on": true,
     "url": "https://www.avito.ru/sankt-peterburg/kvartiry/1-k._kvartira_35_m_2_krovati_8068486880"
+   },
+   "sutochno": {
+    "on": true,
+    "url": "https://sutochno.ru/front/searchapp/detail/2319102"
+   },
+   "ostrovok": {
+    "on": true,
+    "url": "https://ostrovok.ru/hotel/russia/st._petersburg/mid13919170/merino_home_terra_flat/"
+   },
+   "yandex": {
+    "on": true,
+    "url": "https://travel.yandex.ru/hotels/saint-petersburg/merino-home-terra-iarkaia-kvartira-s-nastroeniem/"
+   },
+   "cian": {
+    "on": true,
+    "url": "https://spb.cian.ru/rent/flat/330548802/"
+   },
+   "kvartirka": {
+    "on": true,
+    "url": "https://kvartirka.com/residence/483562/"
+   },
+   "vk": {
+    "on": true,
+    "url": "https://vk.com/market/product/merino-home-quotterraquot-212467984-15786170"
+   },
+   "yandex-realty": {
+    "on": true,
+    "url": "https://realty.yandex.ru/offer/5152097314039642368/"
+   },
+   "bronevik": {
+    "on": true,
+    "url": "https://secure.bronevik.com/ru/hotel/start?hotel_id=907181"
+   },
+   "tvil": {
+    "on": true,
+    "url": "https://tvil.ru/city/sankt-peterburg/flats/2137689/"
    }
   },
   "tasks": [],
